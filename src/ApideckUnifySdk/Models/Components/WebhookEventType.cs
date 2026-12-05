@@ -167,6 +167,15 @@ namespace ApideckUnifySdk.Models.Components
         public static readonly WebhookEventType AccountingRefundCreated = new WebhookEventType("accounting.refund.created");
         public static readonly WebhookEventType AccountingRefundUpdated = new WebhookEventType("accounting.refund.updated");
         public static readonly WebhookEventType AccountingRefundDeleted = new WebhookEventType("accounting.refund.deleted");
+        public static readonly WebhookEventType AccountingJournalEntryCreated = new WebhookEventType("accounting.journal_entry.created");
+        public static readonly WebhookEventType AccountingJournalEntryUpdated = new WebhookEventType("accounting.journal_entry.updated");
+        public static readonly WebhookEventType AccountingJournalEntryDeleted = new WebhookEventType("accounting.journal_entry.deleted");
+        public static readonly WebhookEventType AccountingEmployeeCreated = new WebhookEventType("accounting.employee.created");
+        public static readonly WebhookEventType AccountingEmployeeUpdated = new WebhookEventType("accounting.employee.updated");
+        public static readonly WebhookEventType AccountingEmployeeDeleted = new WebhookEventType("accounting.employee.deleted");
+        public static readonly WebhookEventType AccountingSalesOrderCreated = new WebhookEventType("accounting.sales_order.created");
+        public static readonly WebhookEventType AccountingSalesOrderUpdated = new WebhookEventType("accounting.sales_order.updated");
+        public static readonly WebhookEventType AccountingSalesOrderDeleted = new WebhookEventType("accounting.sales_order.deleted");
 
         private static readonly Dictionary <string, WebhookEventType> _knownValues =
             new Dictionary <string, WebhookEventType> ()
@@ -318,7 +327,16 @@ namespace ApideckUnifySdk.Models.Components
                 ["accounting.sales_receipt.deleted"] = AccountingSalesReceiptDeleted,
                 ["accounting.refund.created"] = AccountingRefundCreated,
                 ["accounting.refund.updated"] = AccountingRefundUpdated,
-                ["accounting.refund.deleted"] = AccountingRefundDeleted
+                ["accounting.refund.deleted"] = AccountingRefundDeleted,
+                ["accounting.journal_entry.created"] = AccountingJournalEntryCreated,
+                ["accounting.journal_entry.updated"] = AccountingJournalEntryUpdated,
+                ["accounting.journal_entry.deleted"] = AccountingJournalEntryDeleted,
+                ["accounting.employee.created"] = AccountingEmployeeCreated,
+                ["accounting.employee.updated"] = AccountingEmployeeUpdated,
+                ["accounting.employee.deleted"] = AccountingEmployeeDeleted,
+                ["accounting.sales_order.created"] = AccountingSalesOrderCreated,
+                ["accounting.sales_order.updated"] = AccountingSalesOrderUpdated,
+                ["accounting.sales_order.deleted"] = AccountingSalesOrderDeleted
             };
 
         private static readonly ConcurrentDictionary<string, WebhookEventType> _values =
