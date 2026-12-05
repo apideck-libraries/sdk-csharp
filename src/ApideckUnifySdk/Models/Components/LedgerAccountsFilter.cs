@@ -35,6 +35,12 @@ namespace ApideckUnifySdk.Models.Components
         public Classification? Classification { get; set; }
 
         /// <summary>
+        /// Filter by account type. Supported only on a subset of connectors (e.g. QuickBooks, Intuit Enterprise Suite); connectors that do not support it reject `filter[type]` with a `400 UnsupportedFiltersError`. Returns only accounts whose `type` equals the value, so a type the connector never returns yields an empty list.
+        /// </summary>
+        [SpeakeasyMetadata("queryParam:name=type")]
+        public LedgerAccountsFilterType? Type { get; set; }
+
+        /// <summary>
         /// Filter by account status. Supported only on a subset of connectors (e.g. NetSuite); connectors that do not support it reject `filter[status]` with a `400 UnsupportedFiltersError` — read the account's `status` field in the response and filter client-side instead. See the error's `supported_filters` or the connector's supported filters.
         /// </summary>
         [SpeakeasyMetadata("queryParam:name=status")]

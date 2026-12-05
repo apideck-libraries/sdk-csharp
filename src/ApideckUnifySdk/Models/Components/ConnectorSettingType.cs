@@ -13,6 +13,9 @@ namespace ApideckUnifySdk.Models.Components
     using Newtonsoft.Json;
     using System;
 
+    /// <summary>
+    /// The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+    /// </summary>
     public enum ConnectorSettingType
     {
         [JsonProperty("text")]
@@ -43,6 +46,10 @@ namespace ApideckUnifySdk.Models.Components
         Number,
         [JsonProperty("password")]
         Password,
+        [JsonProperty("copy")]
+        Copy,
+        [JsonProperty("info")]
+        Info,
     }
 
     public static class ConnectorSettingTypeExtension

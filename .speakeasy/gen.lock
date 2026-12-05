@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: f306da52-7172-441d-9f8c-9d055cef9c2a
 management:
-  docChecksum: 317c4b71a3604f822e313b0633d4cc3f
-  docVersion: 10.97.1
-  speakeasyVersion: 1.813.0
-  generationVersion: 2.969.4
-  releaseVersion: 0.61.0
-  configChecksum: b732a021838ce06e36a09f08c4a872b5
+  docChecksum: 24185f9bd5b5e41ace9f9cd21a2b1ddd
+  docVersion: 10.103.3
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.62.0
+  configChecksum: 584e8b9e922d29bf2f2708fb269a02b8
   repoURL: https://github.com/apideck-libraries/sdk-csharp.git
   installationURL: https://github.com/apideck-libraries/sdk-csharp
   published: true
 persistentEdits:
-  generation_id: f7076e37-4a6b-45cf-ac40-a5422af4b2f5
-  pristine_commit_hash: f7e2425fa688990b8f8b8513da317a5cf27896e7
-  pristine_tree_hash: c133fadd86c1b46e3e6feeae74cb84aaaabb1943
+  generation_id: 290a6c11-9c8a-4ef0-bf43-32d3423aedb6
+  pristine_commit_hash: a3bef9208c8bd097262a963b7de09ea03d3cbe75
+  pristine_tree_hash: 445a184deaf1a19b3ce43d85574ac276512800d8
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -978,12 +978,12 @@ trackedFiles:
     pristine_git_object: 27f29fd3a0abf3445de3de480bb77c516ac06645
   docs/Models/Components/ConnectorSetting.md:
     id: 80d4ccc340db
-    last_write_checksum: sha1:989fade23bab7faeeaa44a78dd63f2ae8429d12c
-    pristine_git_object: e65474574d4f8b048f36a254b5f075f772b63348
+    last_write_checksum: sha1:c7f89eabaf4bd054586f4daec8ab7eb881bf38ac
+    pristine_git_object: c004d4c2f54a5e3fbae5204f9bbf20db91ca0c05
   docs/Models/Components/ConnectorSettingType.md:
     id: a41858409d8c
-    last_write_checksum: sha1:34e5021069a5f0981afd3df2055e974cd82d95a8
-    pristine_git_object: ccb927ebb673dfee2f492cf5cbf1c7a6e8957b33
+    last_write_checksum: sha1:8c8e3f174a92bd9de05c6c9c3c73520e23e87455
+    pristine_git_object: 1b0ad902ac72c8d58e777f5d86673e96fe054dad
   docs/Models/Components/ConnectorStatus.md:
     id: ba342ffefd75
     last_write_checksum: sha1:85bab3ea0d6c16c45d65bdd83fa65b299715b852
@@ -3322,12 +3322,16 @@ trackedFiles:
     pristine_git_object: b77a28cab509ed35d6cd119263b17bdec2cbf684
   docs/Models/Components/LedgerAccountsFilter.md:
     id: 63d99e555bfb
-    last_write_checksum: sha1:6f82d5957da83ba975edd36c1a986fbb942dd118
-    pristine_git_object: 4c235fd3ac30898b7010e5d9f8afd1ffc593b852
+    last_write_checksum: sha1:b7f98d1715e50d8f79f12be7b6bb8af2116eedd1
+    pristine_git_object: 710e84c0ceae0cde5fe4d30a653214cee21baf8f
   docs/Models/Components/LedgerAccountsFilterStatus.md:
     id: e57e9f6e4963
     last_write_checksum: sha1:fb5330198e2f122aa5cc300565c85aa8351b3541
     pristine_git_object: 2dff48ffc4d055c4b469c4534b07b778628a4ca7
+  docs/Models/Components/LedgerAccountsFilterType.md:
+    id: 9ca2cc96f768
+    last_write_checksum: sha1:1047936b935ee18f5cb7bf6d6a74eb793001ac0c
+    pristine_git_object: 27de3ebcfb626f2f2bfa55b5dc3e6ae9161a0530
   docs/Models/Components/LedgerAccountsSort.md:
     id: 0ede501bc33e
     last_write_checksum: sha1:afaa567786f16376fbb82c2e92b63798bf42d24e
@@ -4758,8 +4762,8 @@ trackedFiles:
     pristine_git_object: 67297cdd5fa83636e687968feb4db0201853e21a
   docs/Models/Components/WebhookEventType.md:
     id: 234a36136da0
-    last_write_checksum: sha1:a76df8dd14e12d0935b3eaad7ee567e8cd74aa42
-    pristine_git_object: d019c011b1d49caa31345ffb1c347ac98510411c
+    last_write_checksum: sha1:d4affd64aa5acd55d17d4df4812c0fcc61f62ed3
+    pristine_git_object: 51593f357ff2239d1b4ae659099e497acfddcc19
   docs/Models/Components/WebhookSubscription.md:
     id: f2c87de13dad
     last_write_checksum: sha1:b06e12fe1b2de792322638adc12526de94056de5
@@ -8400,10 +8404,6 @@ trackedFiles:
     id: e21b32d786a4
     last_write_checksum: sha1:741fc39b2e3b5df5fb564d95c9f27ccf1c2740d8
     pristine_git_object: 6e79145af1459bb16d70bf962ccec128c14700ec
-  global.json:
-    id: 908e72401bf4
-    last_write_checksum: sha1:3161b880f51cd74e7d1dea069b541d8bf4736dc9
-    pristine_git_object: ef3195af86a7d6ef1e34296c380fd52d85b696fd
   src/ApideckUnifySdk/Accounting.cs:
     id: 961f1e0a0975
     last_write_checksum: sha1:32f1879459775d23f5e1a2915e1d6bad9e87c355
@@ -8454,8 +8454,8 @@ trackedFiles:
     pristine_git_object: 274f03eeb71f04f57a751332299db52aaacdf964
   src/ApideckUnifySdk/ApideckUnifySdk.csproj:
     id: 50925e4d8370
-    last_write_checksum: sha1:47a3660baee1cbb0beac911ed5cd3d70cafba2d6
-    pristine_git_object: 8aa970daaac43c08581eaed7562ba7a3170649b4
+    last_write_checksum: sha1:fe1075267bd6f0849e006caa5c340b8c65ea88be
+    pristine_git_object: b31b58c3ff26d0757cdb42a2d4f5adb74c954c50
   src/ApideckUnifySdk/Apis.cs:
     id: f8e0641f5fd2
     last_write_checksum: sha1:9c8f64e11a8fafb2105515bd3928563add2eebad
@@ -9662,12 +9662,12 @@ trackedFiles:
     pristine_git_object: c206badaf4201cbbefa4d6d48c63487051cb9a24
   src/ApideckUnifySdk/Models/Components/ConnectorSetting.cs:
     id: de53b52fcf70
-    last_write_checksum: sha1:d0c139e0c516ededfa4223080fc8e78a34ab6f6d
-    pristine_git_object: 07a4458392b0fd275dc9a047fdfb9b121c6f7d42
+    last_write_checksum: sha1:bbd863b6f1d4dd5b9c87faf5a609783b345db07e
+    pristine_git_object: 712e8f7e62ae9bd6c7a6fbb27d6b2ff279cbd083
   src/ApideckUnifySdk/Models/Components/ConnectorSettingType.cs:
     id: a9084ad93871
-    last_write_checksum: sha1:2f7541d0d723a1c54e189a8fd220f10e335d748b
-    pristine_git_object: 162aafe7f85f05eda4bfe79fcfe9812a61b84567
+    last_write_checksum: sha1:d030683e50159a62758e4b6941d08a2e46f3fdd5
+    pristine_git_object: aa33d20dc65112cb95f91634748bc1623f6abc07
   src/ApideckUnifySdk/Models/Components/ConnectorStatus.cs:
     id: 75e734daf5d3
     last_write_checksum: sha1:49edee4fb56655d7ee43d7418723a746082b8fb1
@@ -12006,12 +12006,16 @@ trackedFiles:
     pristine_git_object: a9490be7f7a6eeebf5d5c5ebf4df39321a92af88
   src/ApideckUnifySdk/Models/Components/LedgerAccountsFilter.cs:
     id: e1267cb3d0c6
-    last_write_checksum: sha1:d530dbfe9a9855ef85d032d4f72a3f03ce855671
-    pristine_git_object: 19e32441581749844a15e74881c86972fb990d8a
+    last_write_checksum: sha1:1b2f922b3534e507d844844c5ccf03290cd747a7
+    pristine_git_object: 7ce9e89fbd512d97bcf1f08adf4efc66068650a0
   src/ApideckUnifySdk/Models/Components/LedgerAccountsFilterStatus.cs:
     id: 631c8b8827d2
     last_write_checksum: sha1:41725272c32a59fd82ee599237204d97253f239b
     pristine_git_object: 8fc73d3a7c253b296976662286027558eaee407a
+  src/ApideckUnifySdk/Models/Components/LedgerAccountsFilterType.cs:
+    id: dbea985b00f2
+    last_write_checksum: sha1:c3c0ae52cf1b2cd9e6afdbb3519c4968cea7f97c
+    pristine_git_object: f690e7e350f070eac7e05ae3e1776c66a615cb50
   src/ApideckUnifySdk/Models/Components/LedgerAccountsSort.cs:
     id: 7d1292cec29f
     last_write_checksum: sha1:d34db9b264e8925db699a5f31b42a02f35c519fd
@@ -13442,8 +13446,8 @@ trackedFiles:
     pristine_git_object: 9bf3f67d75fc22a7c08eea0c6bd46d785bbb1360
   src/ApideckUnifySdk/Models/Components/WebhookEventType.cs:
     id: a828dc57a2a8
-    last_write_checksum: sha1:2b9477f9a2d38e9cb4776641eee6599b8ab2cf6d
-    pristine_git_object: ba0f5f4b77cb07ac8563c6fc68db90696aeec8b0
+    last_write_checksum: sha1:8559c9c5ea493addb292e15a1c0dbfe868a43298
+    pristine_git_object: 80514f22d032420ecd2590fa28d599f3f83ca93e
   src/ApideckUnifySdk/Models/Components/WebhookSubscription.cs:
     id: b82126db84a7
     last_write_checksum: sha1:4e9f6e8f2d33785ffdea1522966231577607cb15
@@ -16746,8 +16750,8 @@ trackedFiles:
     pristine_git_object: bb47f035ba924dde31f11c2faf8734258db2bdfb
   src/ApideckUnifySdk/SDKConfig.cs:
     id: d0c59f3600e4
-    last_write_checksum: sha1:611712d844dcb58a83d4ff9b7d7306662cdd99a2
-    pristine_git_object: 463b38dab967ca931eedd223680e21ae1066818b
+    last_write_checksum: sha1:a0ee1b8395e85cbbf73446f1ee6e61909c7c44ca
+    pristine_git_object: a7e8e322b5fa40c42eed520592327195507657b3
   src/ApideckUnifySdk/SalesOrders.cs:
     id: c2fc472e0bd6
     last_write_checksum: sha1:1695b3fde3c609c07e235b65b9a8b5b9f6cc0149
@@ -16814,8 +16818,8 @@ trackedFiles:
     pristine_git_object: 48bf1619cd6645885f6b21de93f53a6192babc9d
   src/ApideckUnifySdk/Utils/Constants.cs:
     id: c02a6c05b62d
-    last_write_checksum: sha1:e0811dbc668accd94571039648a0d2245c4a9c63
-    pristine_git_object: 0ad1bb3a53c2ca5e654dd55f40affbf6bd398279
+    last_write_checksum: sha1:b00eafd59379f6092b3a17431da6fa7b56e5cb95
+    pristine_git_object: 208dfe5ac1d45ef14202c6cb049b93c40400d91c
   src/ApideckUnifySdk/Utils/DecimalStrConverter.cs:
     id: 9fefc3eba201
     last_write_checksum: sha1:3b6ec91d9f3ee80496be6181b9b377412a86a3ea
@@ -35311,7 +35315,7 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Csharp SDK Changes:\n* `Apideck.Accounting.JournalEntries.List()`: \n  *  `request.Filter` **Changed**\n"
+releaseNotes: "## Csharp SDK Changes:\n* `Apideck.Connector.Connectors.List()`:  `response.data[].Settings[].Type` **Changed** (Breaking ⚠️)\n* `Apideck.Connector.Connectors.Get()`:  `response.data.Settings[].Type` **Changed** (Breaking ⚠️)\n* `Apideck.Accounting.LedgerAccounts.List()`: \n  *  `request.Filter` **Changed**\n* `Apideck.Webhook.Webhooks.List()`:  `response.data[].Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Create()`: \n  *  `request.createWebhookRequest.Events[]` **Changed**\n  *  `response.data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Get()`:  `response.data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Update()`: \n  *  `request.updateWebhookRequest.Events[]` **Changed**\n  *  `response.data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Delete()`:  `response.data.Events[]` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - ApideckUnifySdk.sln

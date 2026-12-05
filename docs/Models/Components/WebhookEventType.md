@@ -164,3 +164,12 @@ var custom = WebhookEventType.Of("custom_value");
 | `AccountingRefundCreated`                | accounting.refund.created                |
 | `AccountingRefundUpdated`                | accounting.refund.updated                |
 | `AccountingRefundDeleted`                | accounting.refund.deleted                |
+| `AccountingJournalEntryCreated`          | accounting.journal_entry.created         |
+| `AccountingJournalEntryUpdated`          | accounting.journal_entry.updated         |
+| `AccountingJournalEntryDeleted`          | accounting.journal_entry.deleted         |
+| `AccountingEmployeeCreated`              | accounting.employee.created              |
+| `AccountingEmployeeUpdated`              | accounting.employee.updated              |
+| `AccountingEmployeeDeleted`              | accounting.employee.deleted              |
+| `AccountingSalesOrderCreated`            | accounting.sales_order.created           |
+| `AccountingSalesOrderUpdated`            | accounting.sales_order.updated           |
+| `AccountingSalesOrderDeleted`            | accounting.sales_order.deleted           |
