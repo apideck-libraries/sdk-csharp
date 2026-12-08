@@ -1210,6 +1210,14 @@ var sdk = new Apideck(
 );
 ```
 
+File upload operations use a separate server. In the US region, the upload server is `https://upload-us.apideck.com`. To upload files in the US region, set the `serverUrl` argument:
+```csharp
+var res = await sdk.Accounting.Attachments.UploadAsync(
+    request: req,
+    serverUrl: "https://upload-us.apideck.com"
+);
+```
+
 <!-- Start Custom HTTP Client [http-client] -->
 ## Custom HTTP Client
 
