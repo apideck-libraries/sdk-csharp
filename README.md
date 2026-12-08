@@ -1198,6 +1198,18 @@ var res = await sdk.Accounting.Attachments.UploadAsync(
 ```
 <!-- End Server Selection [server] -->
 
+### Use the US region
+
+Apideck Unify is also available in the US region at `https://unify-us.apideck.com`. To send requests to the US region, set `serverUrl` to this URL when you initialize the SDK client:
+```csharp
+var sdk = new Apideck(
+    serverUrl: "https://unify-us.apideck.com",
+    consumerId: "test-consumer",
+    appId: "dSBdXd2H6Mqwfg0atXHXYcysLJE9qyn1VwBtXHX",
+    apiKey: "<YOUR_BEARER_TOKEN_HERE>"
+);
+```
+
 <!-- Start Custom HTTP Client [http-client] -->
 ## Custom HTTP Client
 
