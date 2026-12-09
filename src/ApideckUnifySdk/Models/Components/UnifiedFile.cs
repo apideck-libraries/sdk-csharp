@@ -34,8 +34,8 @@ namespace ApideckUnifySdk.Models.Components
         /// <summary>
         /// The name of the file.
         /// </summary>
-        [JsonProperty("name", NullValueHandling = NullValueHandling.Include)]
-        public string? Name { get; set; }
+        [JsonProperty("name")]
+        public string? Name { get; set; } = null;
 
         /// <summary>
         /// Optional description of the file.

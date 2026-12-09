@@ -21,12 +21,12 @@ namespace ApideckUnifySdk.Models.Components
         /// Unique identifier for the company in the downstream system. Use this value in the x-apideck-company-id header to scope requests to this company.
         /// </summary>
         [JsonProperty("id")]
-        public string Id { get; set; } = default!;
+        public string? Id { get; set; }
 
         /// <summary>
         /// Display name of the company.
         /// </summary>
         [JsonProperty("name")]
-        public string Name { get; set; } = default!;
+        public string? Name { get; set; }
     }
 }

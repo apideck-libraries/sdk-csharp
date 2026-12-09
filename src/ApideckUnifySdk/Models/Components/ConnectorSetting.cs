@@ -21,6 +21,9 @@ namespace ApideckUnifySdk.Models.Components
         [JsonProperty("label")]
         public string? Label { get; set; }
 
+        /// <summary>
+        /// The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+        /// </summary>
         [JsonProperty("type")]
         public ConnectorSettingType? Type { get; set; }
 

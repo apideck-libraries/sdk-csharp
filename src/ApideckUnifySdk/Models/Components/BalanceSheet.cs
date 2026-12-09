@@ -17,6 +17,6 @@ namespace ApideckUnifySdk.Models.Components
     public class BalanceSheet
     {
         [JsonProperty("reports")]
-        public List<Reports> Reports { get; set; } = default!;
+        public List<Reports>? Reports { get; set; }
     }
 }
