@@ -29,7 +29,7 @@ namespace ApideckUnifySdk.Models.Components
         /// The name of the List.
         /// </summary>
         [JsonProperty("name")]
-        public string Name { get; set; } = default!;
+        public string? Name { get; set; }
 
         /// <summary>
         /// The description of the List.

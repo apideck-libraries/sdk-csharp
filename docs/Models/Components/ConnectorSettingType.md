@@ -1,5 +1,7 @@
 # ConnectorSettingType
 
+The type of the setting. `copy` displays a server-derived value with a copy affordance and `info` displays guidance only. Neither accepts input.
+
 ## Example Usage
 
 ```csharp
@@ -27,3 +29,5 @@ var value = ConnectorSettingType.Text;
 | `Time`           | time             |
 | `Number`         | number           |
 | `Password`       | password         |
+| `Copy`           | copy             |
+| `Info`           | info             |

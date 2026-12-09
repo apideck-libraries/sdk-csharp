@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: f306da52-7172-441d-9f8c-9d055cef9c2a
 management:
-  docChecksum: 317c4b71a3604f822e313b0633d4cc3f
-  docVersion: 10.97.1
-  speakeasyVersion: 1.813.0
-  generationVersion: 2.969.4
-  releaseVersion: 0.61.0
-  configChecksum: b732a021838ce06e36a09f08c4a872b5
+  docChecksum: d6d0dc457c4ecc934cd6bb3e23cf91a4
+  docVersion: 10.104.1
+  speakeasyVersion: 1.813.4
+  generationVersion: 2.969.7
+  releaseVersion: 0.62.0
+  configChecksum: 584e8b9e922d29bf2f2708fb269a02b8
   repoURL: https://github.com/apideck-libraries/sdk-csharp.git
   installationURL: https://github.com/apideck-libraries/sdk-csharp
   published: true
 persistentEdits:
-  generation_id: f7076e37-4a6b-45cf-ac40-a5422af4b2f5
-  pristine_commit_hash: f7e2425fa688990b8f8b8513da317a5cf27896e7
-  pristine_tree_hash: c133fadd86c1b46e3e6feeae74cb84aaaabb1943
+  generation_id: 008f78ad-da11-4c39-9992-f332c628d25c
+  pristine_commit_hash: 5bda744aa9ed41152201a357d126c2ca9acc09c0
+  pristine_tree_hash: 65ad965c4e265f0923fa8aa60a3fb04d5f2c0635
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -86,8 +86,8 @@ trackedFiles:
     pristine_git_object: 25af87bfbb9813e6c4f38d8871cce70965ee7592
   docs/Models/Components/AccountingConnectionCompany.md:
     id: c781e50b5ab1
-    last_write_checksum: sha1:202f7f4b5d28e95bacb4e69ab287bbf74dc86294
-    pristine_git_object: a9b1e8e45823c686768063011299a2d12a5ae18d
+    last_write_checksum: sha1:2b6f4124e7bf00cec84d7b096df0a2d7d0b16790
+    pristine_git_object: f67356bf3473b9f8ae699d31e9fa66429e8b0930
   docs/Models/Components/AccountingDepartment.md:
     id: 5c38bd190230
     last_write_checksum: sha1:024feace55aa113fa7a07097adb98e563152bd2d
@@ -346,8 +346,8 @@ trackedFiles:
     pristine_git_object: 818109c284888c4065279b35e77455df142a480c
   docs/Models/Components/BalanceSheet.md:
     id: 3dadd37b9c48
-    last_write_checksum: sha1:f2f659d85cf04b8665687980f37d437f051ec1cb
-    pristine_git_object: 4105ca279daa46055aeaa12a7f7534fa1948c5b2
+    last_write_checksum: sha1:c0ad6c5b68145de29623cdb8125cea5b93d9b6bb
+    pristine_git_object: 880b6118a2ff1e6a235222dd8e9bded1382b8997
   docs/Models/Components/BalanceSheetAssetsAccount.md:
     id: d112adf488e0
     last_write_checksum: sha1:14bae4286c69c4170385975be6de41bf45893a0d
@@ -978,12 +978,12 @@ trackedFiles:
     pristine_git_object: 27f29fd3a0abf3445de3de480bb77c516ac06645
   docs/Models/Components/ConnectorSetting.md:
     id: 80d4ccc340db
-    last_write_checksum: sha1:989fade23bab7faeeaa44a78dd63f2ae8429d12c
-    pristine_git_object: e65474574d4f8b048f36a254b5f075f772b63348
+    last_write_checksum: sha1:c7f89eabaf4bd054586f4daec8ab7eb881bf38ac
+    pristine_git_object: c004d4c2f54a5e3fbae5204f9bbf20db91ca0c05
   docs/Models/Components/ConnectorSettingType.md:
     id: a41858409d8c
-    last_write_checksum: sha1:34e5021069a5f0981afd3df2055e974cd82d95a8
-    pristine_git_object: ccb927ebb673dfee2f492cf5cbf1c7a6e8957b33
+    last_write_checksum: sha1:8c8e3f174a92bd9de05c6c9c3c73520e23e87455
+    pristine_git_object: 1b0ad902ac72c8d58e777f5d86673e96fe054dad
   docs/Models/Components/ConnectorStatus.md:
     id: ba342ffefd75
     last_write_checksum: sha1:85bab3ea0d6c16c45d65bdd83fa65b299715b852
@@ -1898,8 +1898,8 @@ trackedFiles:
     pristine_git_object: 684fe062f1205f477b7a849da6715614db466d92
   docs/Models/Components/EcommerceOrderLineItem.md:
     id: 734ef38b666d
-    last_write_checksum: sha1:5265d43b0fc8155b293be7a1bad3c13d65ee2616
-    pristine_git_object: c5a490d6c9325cfee1f30e24561bc5a335e6c847
+    last_write_checksum: sha1:05c09377501264b8a1837ad16d85a388a88d352b
+    pristine_git_object: 56b43f3f9e8e2c14c1afe690768e97f5beb12e88
   docs/Models/Components/EcommerceOrderPaymentStatus.md:
     id: 98ecb85fbf44
     last_write_checksum: sha1:ffb0da41576e5eb06432b10663128c2755ed189a
@@ -1982,8 +1982,8 @@ trackedFiles:
     pristine_git_object: 2bd00f3a78e3c42cdd4a63b49774797eec745a3b
   docs/Models/Components/EmployeePayroll.md:
     id: 0033ba34c051
-    last_write_checksum: sha1:90fbadac4874b7e00d4e5217d4a6ef94b7bb5ecf
-    pristine_git_object: e3ce392981bb105f2c39578892bc2514c17a6119
+    last_write_checksum: sha1:7eebc890eeb94f52907f02ebc2e19562d346522f
+    pristine_git_object: a4e77ff9efd7d4c6ddc16225687f0242fe7f840f
   docs/Models/Components/EmployeeSchedules.md:
     id: c646a3d41838
     last_write_checksum: sha1:bcb211aa7df4994fe2cdabb55bd25c5a833ec932
@@ -2250,8 +2250,8 @@ trackedFiles:
     pristine_git_object: 79f0a07d54490b96bb09b2e27cae335338a13dac
   docs/Models/Components/Folder.md:
     id: e3fe39d4fbfc
-    last_write_checksum: sha1:fca954322e3378d7d8a7066ed3e8f73c03cab11a
-    pristine_git_object: 2e7540d41486528bf4e1e1e2daba67b33d522872
+    last_write_checksum: sha1:6572722ca6073525706c5f703cb498e9728ce87b
+    pristine_git_object: b59b5940649e7cdc63b2b30d2827c14eec778ad3
   docs/Models/Components/FormField.md:
     id: cce8299b5ad2
     last_write_checksum: sha1:48817edd90423a9a17201e87cdd71276d8888cd5
@@ -2286,12 +2286,12 @@ trackedFiles:
     pristine_git_object: 6c4c539965ec94a8f5d86e59ff95ed7754c47348
   docs/Models/Components/GeneralLedgerTransaction.md:
     id: 2e71c352a42e
-    last_write_checksum: sha1:12002b829da5c770b74487576d153b51f2f153c4
-    pristine_git_object: ea83042638f993904ea276a18ba5683f3345fbff
+    last_write_checksum: sha1:965d9ba2683983aa1698cdc9520d114cc9ac0f3e
+    pristine_git_object: 5a08365b2d13c93689eee8136985a1ff4729edee
   docs/Models/Components/GeneralLedgerTransactionLineItem.md:
     id: 70832bf52ffd
-    last_write_checksum: sha1:21ed4606dc608f0e4fdc1efd30404dee879e12ec
-    pristine_git_object: 5d7b817b1e28db501205fd617012902749d55a9c
+    last_write_checksum: sha1:64705e8c4dbf5278aefc196f63b143316359174d
+    pristine_git_object: 5cd4e21a52a13661e62f1ae1cd30ac40423ecc7b
   docs/Models/Components/GeneralLedgerTransactionLineItemType.md:
     id: dc253c0e4325
     last_write_checksum: sha1:669063534a25e6b58619104227a09898219e6ff2
@@ -3322,12 +3322,16 @@ trackedFiles:
     pristine_git_object: b77a28cab509ed35d6cd119263b17bdec2cbf684
   docs/Models/Components/LedgerAccountsFilter.md:
     id: 63d99e555bfb
-    last_write_checksum: sha1:6f82d5957da83ba975edd36c1a986fbb942dd118
-    pristine_git_object: 4c235fd3ac30898b7010e5d9f8afd1ffc593b852
+    last_write_checksum: sha1:b7f98d1715e50d8f79f12be7b6bb8af2116eedd1
+    pristine_git_object: 710e84c0ceae0cde5fe4d30a653214cee21baf8f
   docs/Models/Components/LedgerAccountsFilterStatus.md:
     id: e57e9f6e4963
     last_write_checksum: sha1:fb5330198e2f122aa5cc300565c85aa8351b3541
     pristine_git_object: 2dff48ffc4d055c4b469c4534b07b778628a4ca7
+  docs/Models/Components/LedgerAccountsFilterType.md:
+    id: 9ca2cc96f768
+    last_write_checksum: sha1:1047936b935ee18f5cb7bf6d6a74eb793001ac0c
+    pristine_git_object: 27de3ebcfb626f2f2bfa55b5dc3e6ae9161a0530
   docs/Models/Components/LedgerAccountsSort.md:
     id: 0ede501bc33e
     last_write_checksum: sha1:afaa567786f16376fbb82c2e92b63798bf42d24e
@@ -3486,8 +3490,8 @@ trackedFiles:
     pristine_git_object: 18d7b07043f89ab9c5fc8644f29330e2ffecc899
   docs/Models/Components/List.md:
     id: 6a3a65587639
-    last_write_checksum: sha1:4ae80814eeda0cfcdac5445bcfb19042d4462002
-    pristine_git_object: 5fd834fc5507a0241298de8e20fa84ac7318af71
+    last_write_checksum: sha1:c5fc26c75956e568f3b61c3fa1dbf8467d366eaa
+    pristine_git_object: c441a7712fcc68f9b47fd5768c7a40cf1c339d07
   docs/Models/Components/ListMember.md:
     id: 29d6bb60187b
     last_write_checksum: sha1:e047d98ee26f68acc255e72fa62256afa896adef
@@ -3738,8 +3742,8 @@ trackedFiles:
     pristine_git_object: ed47dc61a13355493c61669d4bd60161ceff97fe
   docs/Models/Components/Payroll.md:
     id: c93024fe17be
-    last_write_checksum: sha1:fe1a62a1cb8f149248a5f47401e12e8eabc82f34
-    pristine_git_object: 9b651609a6fabdf2545c0b1fb3d7f0218b6de86e
+    last_write_checksum: sha1:4fc5bf0029097c88c75271cbb5e6e7c735eade47
+    pristine_git_object: 31762ffc02ed815072f3789d95d48b8166658920
   docs/Models/Components/PayrollTotals.md:
     id: 41d5620e92e4
     last_write_checksum: sha1:3237186e816f1892ce35ed1288a925c60622df02
@@ -3802,8 +3806,8 @@ trackedFiles:
     pristine_git_object: b73a18fe8054351a5b147a07c592e8733d7f3357
   docs/Models/Components/ProfitAndLoss.md:
     id: 951768c39056
-    last_write_checksum: sha1:bfad5b7936d6aeafd658ca98c23366a68320f729
-    pristine_git_object: b70d263bd57bb36e6828224c74f0885f5006cb31
+    last_write_checksum: sha1:ec0f35f7b4328650574556a05cd9e748c8f746ee
+    pristine_git_object: 4e4129646fa28669867f195501565d33ab953749
   docs/Models/Components/ProfitAndLossFilter.md:
     id: 8c94b0976307
     last_write_checksum: sha1:f0405cbc3d01ddeed85260f76e41531177685554
@@ -4078,8 +4082,8 @@ trackedFiles:
     pristine_git_object: 5609230b537217f38bdcde52d64b127bcbbe0668
   docs/Models/Components/Schedule.md:
     id: 5c919cc5e452
-    last_write_checksum: sha1:68e79db3429db92def52050f43e981368d38e5a7
-    pristine_git_object: 83cc1e07fd84fa70165f9538e1242edcaec49ddd
+    last_write_checksum: sha1:448f780e9bcae5378605bfe7f23d005445564a65
+    pristine_git_object: cc117e2e63d3c1c7cb48b67260dfe256d4a17a41
   docs/Models/Components/ScheduleStatus.md:
     id: dd59a2b4fd19
     last_write_checksum: sha1:e678a90eb36e6734f196531b531c95e5026cba12
@@ -4370,8 +4374,8 @@ trackedFiles:
     pristine_git_object: b26ac633e6e9b7edd343a8800680752e77894cdf
   docs/Models/Components/TrackingItem.md:
     id: eb394d3aae93
-    last_write_checksum: sha1:7e02d18bd642dbbb5b032040541a73a9a4fb2273
-    pristine_git_object: d09cecbadb92ecd85bf969823f807df9496356f4
+    last_write_checksum: sha1:c0522d1d59129bc7ccb1703c406e517c918d8e9c
+    pristine_git_object: df03dae86396859788f7a7318f59d8f8864f88b0
   docs/Models/Components/TransactionType.md:
     id: 556898f9ef43
     last_write_checksum: sha1:f94c7c7f6829d38648eabe17a9de68e10ce81aef
@@ -4382,8 +4386,8 @@ trackedFiles:
     pristine_git_object: 1b9cba960989573fea378f559f41900a3f3437f6
   docs/Models/Components/TrialBalance.md:
     id: 5c48954f65f9
-    last_write_checksum: sha1:402611a8165d7bdfcd458ac2dcc2a75ca7a41953
-    pristine_git_object: ea928660c9cee047fce78f40066c53085542a914
+    last_write_checksum: sha1:9f5a952831d7b3776c1ac9a854ea045b44c703c7
+    pristine_git_object: 72774472c58074f32c1335f6a60b18bf8cba5916
   docs/Models/Components/TrialBalanceFilter.md:
     id: c27361eec638
     last_write_checksum: sha1:daf7bc02c0dd9aaab96e733aa8fd2e2b92b09e3f
@@ -4422,8 +4426,8 @@ trackedFiles:
     pristine_git_object: 51da1afc0352b5ea86e54454a4e2a25d89b87f6f
   docs/Models/Components/UnifiedFile.md:
     id: d7c5e1ee6eb2
-    last_write_checksum: sha1:19fc305a1dd03dca06575f48ee7be3a1580a9536
-    pristine_git_object: 3fba2a9219e42347624489bdcbf9e9aeaa3abced
+    last_write_checksum: sha1:1dfca8b4aff0b334d5977c3f3cd7e6a3860a2a08
+    pristine_git_object: bcbcb24c587e9ba8e2c763cbef5cbe08225684df
   docs/Models/Components/UnifiedId.md:
     id: 22e834a27954
     last_write_checksum: sha1:ffd5cd922cd1bffe489644e990a759e09981384f
@@ -4758,8 +4762,8 @@ trackedFiles:
     pristine_git_object: 67297cdd5fa83636e687968feb4db0201853e21a
   docs/Models/Components/WebhookEventType.md:
     id: 234a36136da0
-    last_write_checksum: sha1:a76df8dd14e12d0935b3eaad7ee567e8cd74aa42
-    pristine_git_object: d019c011b1d49caa31345ffb1c347ac98510411c
+    last_write_checksum: sha1:d4affd64aa5acd55d17d4df4812c0fcc61f62ed3
+    pristine_git_object: 51593f357ff2239d1b4ae659099e497acfddcc19
   docs/Models/Components/WebhookSubscription.md:
     id: f2c87de13dad
     last_write_checksum: sha1:b06e12fe1b2de792322638adc12526de94056de5
@@ -8400,10 +8404,6 @@ trackedFiles:
     id: e21b32d786a4
     last_write_checksum: sha1:741fc39b2e3b5df5fb564d95c9f27ccf1c2740d8
     pristine_git_object: 6e79145af1459bb16d70bf962ccec128c14700ec
-  global.json:
-    id: 908e72401bf4
-    last_write_checksum: sha1:3161b880f51cd74e7d1dea069b541d8bf4736dc9
-    pristine_git_object: ef3195af86a7d6ef1e34296c380fd52d85b696fd
   src/ApideckUnifySdk/Accounting.cs:
     id: 961f1e0a0975
     last_write_checksum: sha1:32f1879459775d23f5e1a2915e1d6bad9e87c355
@@ -8454,8 +8454,8 @@ trackedFiles:
     pristine_git_object: 274f03eeb71f04f57a751332299db52aaacdf964
   src/ApideckUnifySdk/ApideckUnifySdk.csproj:
     id: 50925e4d8370
-    last_write_checksum: sha1:47a3660baee1cbb0beac911ed5cd3d70cafba2d6
-    pristine_git_object: 8aa970daaac43c08581eaed7562ba7a3170649b4
+    last_write_checksum: sha1:fe1075267bd6f0849e006caa5c340b8c65ea88be
+    pristine_git_object: b31b58c3ff26d0757cdb42a2d4f5adb74c954c50
   src/ApideckUnifySdk/Apis.cs:
     id: f8e0641f5fd2
     last_write_checksum: sha1:9c8f64e11a8fafb2105515bd3928563add2eebad
@@ -8770,8 +8770,8 @@ trackedFiles:
     pristine_git_object: fabc2585c7bd9f47c309cda794c7bf865e14ba2d
   src/ApideckUnifySdk/Models/Components/AccountingConnectionCompany.cs:
     id: 4a8ae1a12c52
-    last_write_checksum: sha1:9eee86c1f8fa44eb15aa1251b192d5168c7bacaf
-    pristine_git_object: 2b0fc02e1c6e42af6671bd51165463ad27d36f38
+    last_write_checksum: sha1:e545f09eee8efa97c2fa86a1d7109c55db6379a7
+    pristine_git_object: 5efe7375ef817e511589044132e1849c067b28ba
   src/ApideckUnifySdk/Models/Components/AccountingDepartment.cs:
     id: 0cd4da5b0abb
     last_write_checksum: sha1:3e6bc7f32d1de4bc97388b9d78b329a1bfb30b00
@@ -9030,8 +9030,8 @@ trackedFiles:
     pristine_git_object: 041225a978faa3b4d8a433e81185ce2e8fa42a8e
   src/ApideckUnifySdk/Models/Components/BalanceSheet.cs:
     id: d44b985f7077
-    last_write_checksum: sha1:a25c1dac27ea8b61a2007b3bc298ebe7f8207b0e
-    pristine_git_object: 76f6ddec5f2376ea961e4f7beb3952b67e976ac1
+    last_write_checksum: sha1:8b30e5abc37d1f3e9ac6a55fff95e118131418cc
+    pristine_git_object: 8b96d0686efa77cfe7e411c005fd8cddcb8e1c85
   src/ApideckUnifySdk/Models/Components/BalanceSheetAssetsAccount.cs:
     id: 5bcfdc92a9b5
     last_write_checksum: sha1:1803fe8eae94a197f668f62a6ca6ec246516094c
@@ -9662,12 +9662,12 @@ trackedFiles:
     pristine_git_object: c206badaf4201cbbefa4d6d48c63487051cb9a24
   src/ApideckUnifySdk/Models/Components/ConnectorSetting.cs:
     id: de53b52fcf70
-    last_write_checksum: sha1:d0c139e0c516ededfa4223080fc8e78a34ab6f6d
-    pristine_git_object: 07a4458392b0fd275dc9a047fdfb9b121c6f7d42
+    last_write_checksum: sha1:bbd863b6f1d4dd5b9c87faf5a609783b345db07e
+    pristine_git_object: 712e8f7e62ae9bd6c7a6fbb27d6b2ff279cbd083
   src/ApideckUnifySdk/Models/Components/ConnectorSettingType.cs:
     id: a9084ad93871
-    last_write_checksum: sha1:2f7541d0d723a1c54e189a8fd220f10e335d748b
-    pristine_git_object: 162aafe7f85f05eda4bfe79fcfe9812a61b84567
+    last_write_checksum: sha1:d030683e50159a62758e4b6941d08a2e46f3fdd5
+    pristine_git_object: aa33d20dc65112cb95f91634748bc1623f6abc07
   src/ApideckUnifySdk/Models/Components/ConnectorStatus.cs:
     id: 75e734daf5d3
     last_write_checksum: sha1:49edee4fb56655d7ee43d7418723a746082b8fb1
@@ -10582,8 +10582,8 @@ trackedFiles:
     pristine_git_object: 149059d0cd01869c2a6b1661064976733b6275fe
   src/ApideckUnifySdk/Models/Components/EcommerceOrderLineItem.cs:
     id: 6df7e3e4d606
-    last_write_checksum: sha1:f2286277d2c743180aa2754fc8584a4075ddcaa1
-    pristine_git_object: a56bf25ddfe9fdce6180e43ae7750c31965b3ee7
+    last_write_checksum: sha1:842febd4578efb4eed829f6ae478d6d515fc1c66
+    pristine_git_object: 4d923003028ddf351c8dce5983199f4bf87d7f05
   src/ApideckUnifySdk/Models/Components/EcommerceOrderPaymentStatus.cs:
     id: 3a7774d08eb0
     last_write_checksum: sha1:6729507a361dc771dbfb66d500129c22b46842bd
@@ -10666,8 +10666,8 @@ trackedFiles:
     pristine_git_object: 3ddf1cfd22752cfdadea26757de95aba716cd4ee
   src/ApideckUnifySdk/Models/Components/EmployeePayroll.cs:
     id: ba6c78a299ef
-    last_write_checksum: sha1:45e4537f1f552df459cb2582cf05214aaf4c65ff
-    pristine_git_object: c62c247aac9f088af151f16ea0bf3d4cc31211a6
+    last_write_checksum: sha1:798f1d6e0c999b4886e1d9ce019779d24a3b8d58
+    pristine_git_object: e6bb4ae6d5febd4001ae40130ecfee5be07b6aa6
   src/ApideckUnifySdk/Models/Components/EmployeeSchedules.cs:
     id: 0fa6fa8a3a7b
     last_write_checksum: sha1:a199818ab2dbd0b52453dd864a080f7dd879a96f
@@ -10934,8 +10934,8 @@ trackedFiles:
     pristine_git_object: eb519397a56877648608c4e81da2b4ccbb3ae20f
   src/ApideckUnifySdk/Models/Components/Folder.cs:
     id: 10ee277e6e7f
-    last_write_checksum: sha1:336f79db0b4557d4849a81801e203b2fc51c44ee
-    pristine_git_object: 933274edeb34224821c01f82912ad3085cf65381
+    last_write_checksum: sha1:f8de2f62a86d0543e09256ac37e54e9888227ada
+    pristine_git_object: fc540bc70e13ee22391f09d8c4bbc820580891c1
   src/ApideckUnifySdk/Models/Components/FormField.cs:
     id: 26e7a12af973
     last_write_checksum: sha1:2b27517382afdd3aa1aa411b08e7b453b01b20a8
@@ -10970,12 +10970,12 @@ trackedFiles:
     pristine_git_object: a08272f932089fc38d22f8667671ef6b453c78ba
   src/ApideckUnifySdk/Models/Components/GeneralLedgerTransaction.cs:
     id: 8f5560e35fae
-    last_write_checksum: sha1:ff5d477a6cc2a4d262d700b5d86d020c4dd002c6
-    pristine_git_object: 5ca71134a6e926cc140a5e3227438a12541655b3
+    last_write_checksum: sha1:b839e58596eeeea98aa52730d8af20e059108a1f
+    pristine_git_object: 2dd0b928cacb12cd332475adff98c304ed81704b
   src/ApideckUnifySdk/Models/Components/GeneralLedgerTransactionLineItem.cs:
     id: 65946bfc2d33
-    last_write_checksum: sha1:983b50fbc417a1f55b3356902dae00595f93b5d8
-    pristine_git_object: fd848dec8fdc546d7104df31575943956c69a0c9
+    last_write_checksum: sha1:46ab71055b7022900fd29865ef18a8c5561673fb
+    pristine_git_object: 72db6c5267b27c59c61f61d0dfac879d48cd59f6
   src/ApideckUnifySdk/Models/Components/GeneralLedgerTransactionLineItemType.cs:
     id: 4ce97176e004
     last_write_checksum: sha1:2d59cc83713f478bb660c3fb4bbc2add5a597a3e
@@ -12006,12 +12006,16 @@ trackedFiles:
     pristine_git_object: a9490be7f7a6eeebf5d5c5ebf4df39321a92af88
   src/ApideckUnifySdk/Models/Components/LedgerAccountsFilter.cs:
     id: e1267cb3d0c6
-    last_write_checksum: sha1:d530dbfe9a9855ef85d032d4f72a3f03ce855671
-    pristine_git_object: 19e32441581749844a15e74881c86972fb990d8a
+    last_write_checksum: sha1:1b2f922b3534e507d844844c5ccf03290cd747a7
+    pristine_git_object: 7ce9e89fbd512d97bcf1f08adf4efc66068650a0
   src/ApideckUnifySdk/Models/Components/LedgerAccountsFilterStatus.cs:
     id: 631c8b8827d2
     last_write_checksum: sha1:41725272c32a59fd82ee599237204d97253f239b
     pristine_git_object: 8fc73d3a7c253b296976662286027558eaee407a
+  src/ApideckUnifySdk/Models/Components/LedgerAccountsFilterType.cs:
+    id: dbea985b00f2
+    last_write_checksum: sha1:c3c0ae52cf1b2cd9e6afdbb3519c4968cea7f97c
+    pristine_git_object: f690e7e350f070eac7e05ae3e1776c66a615cb50
   src/ApideckUnifySdk/Models/Components/LedgerAccountsSort.cs:
     id: 7d1292cec29f
     last_write_checksum: sha1:d34db9b264e8925db699a5f31b42a02f35c519fd
@@ -12170,8 +12174,8 @@ trackedFiles:
     pristine_git_object: eb722dfe2c43525930ea8475d93e2d7f7f51bc32
   src/ApideckUnifySdk/Models/Components/List.cs:
     id: 46a0947c854e
-    last_write_checksum: sha1:24466ca9e36e74b66e2a39cea397b25a4ad22946
-    pristine_git_object: 620c76238e1e85e8ac60cb50d12baf8eea47e4e1
+    last_write_checksum: sha1:4ad062b729f2228781d9d40e4e6b362ad709d4c2
+    pristine_git_object: a0a3446be4d8b5d27a0cccee675d4588a44064e0
   src/ApideckUnifySdk/Models/Components/ListMember.cs:
     id: a45bb86c3a35
     last_write_checksum: sha1:020f17079c8ee4f0b9d2fd0136d2c4161a3ed831
@@ -12422,8 +12426,8 @@ trackedFiles:
     pristine_git_object: a2f4b1052b00283bb2dac23f7e1451d6632a3f56
   src/ApideckUnifySdk/Models/Components/Payroll.cs:
     id: bed58a9dfd09
-    last_write_checksum: sha1:a6b197af43d848cfc82d1204d4603a7791d7afdc
-    pristine_git_object: bc42718c51d2837ffb6b192e881124451b1323d1
+    last_write_checksum: sha1:3d67169dce13e80a007b7d9480bb4b3e9b07e063
+    pristine_git_object: bc443b6a6c26b06123ab3f80c6e69305632839d1
   src/ApideckUnifySdk/Models/Components/PayrollTotals.cs:
     id: c68f26b20f3f
     last_write_checksum: sha1:345baab3718771c3abc52a0131d6da559e1bdeb8
@@ -12486,8 +12490,8 @@ trackedFiles:
     pristine_git_object: e365d01fb0ceb48cf6ed9ffbad4e5caf0b629379
   src/ApideckUnifySdk/Models/Components/ProfitAndLoss.cs:
     id: 00fe3ebf8841
-    last_write_checksum: sha1:f37e615f1f215e1bb9fbeaef61245f834884b4fd
-    pristine_git_object: 9e7d58d85d9c3ec4105a98cf2cf8d47fcf2099b2
+    last_write_checksum: sha1:e5685a3e94c7aca3fabf0664f7298ff1c89067fd
+    pristine_git_object: 6d9fde70fd3f0f341010f8b2513e94b5d4bcda33
   src/ApideckUnifySdk/Models/Components/ProfitAndLossFilter.cs:
     id: a98a666104dd
     last_write_checksum: sha1:51013a2e8e31fd5dbe7b57226493bdaf762c58e2
@@ -12762,8 +12766,8 @@ trackedFiles:
     pristine_git_object: 98290e849246bc3094d9df5d29d8ed3f95fb4e5e
   src/ApideckUnifySdk/Models/Components/Schedule.cs:
     id: 9ca0f45f2afe
-    last_write_checksum: sha1:cfea7ac39edb60f85fa89ba73d3666249d56ff97
-    pristine_git_object: 83510d3953036fce00937c06fa2dae8f67bff767
+    last_write_checksum: sha1:48ff80af6d20dc260fdd8386b0d62e47920250b8
+    pristine_git_object: 3edb373930d9c47c913cab30938674ccad97106d
   src/ApideckUnifySdk/Models/Components/ScheduleStatus.cs:
     id: bd9423ad28ea
     last_write_checksum: sha1:31da9edc572fb92faec662d949e0c964dd5f6a97
@@ -13054,8 +13058,8 @@ trackedFiles:
     pristine_git_object: 4557688695129241b3347f21d5c4e94ba1c20db6
   src/ApideckUnifySdk/Models/Components/TrackingItem.cs:
     id: 4ff093e763c8
-    last_write_checksum: sha1:de2b2a0bcaa73a94b0f6ebb448dcf1ef1f6e0f4c
-    pristine_git_object: 7dd229288cfcfa5acdf31f573f3ed8d470b3e644
+    last_write_checksum: sha1:e280eed96411d8faffe75f090492a1788cafbdfc
+    pristine_git_object: 9321ad07538ba29e443ea796547a2f67a44883ff
   src/ApideckUnifySdk/Models/Components/TransactionType.cs:
     id: 7e17f1c32ba5
     last_write_checksum: sha1:87c766a84f60e1a2e46c90bf07bf478e623963f2
@@ -13066,8 +13070,8 @@ trackedFiles:
     pristine_git_object: 68c793e29fee1215a012595899bdf20e9588356d
   src/ApideckUnifySdk/Models/Components/TrialBalance.cs:
     id: 8cd06013aaa4
-    last_write_checksum: sha1:94002a3e755aec0c4a1527aac1d917bfd36817b1
-    pristine_git_object: 305addebbe46bca6f2fcfd33ec1b6b58b6bafc84
+    last_write_checksum: sha1:66fe042e37332e78bdadcbcbd971149b0d6f4f11
+    pristine_git_object: f18ffde7d76c6322067db08057380ec04dd9b6b6
   src/ApideckUnifySdk/Models/Components/TrialBalanceFilter.cs:
     id: 865d9d8696be
     last_write_checksum: sha1:af219a6971acfafd316cbda397abcab7b8e32811
@@ -13106,8 +13110,8 @@ trackedFiles:
     pristine_git_object: 79c6130b968994ec4492adf41be0703df19f8d6e
   src/ApideckUnifySdk/Models/Components/UnifiedFile.cs:
     id: 913d4d1a2982
-    last_write_checksum: sha1:1b4e25aa8974d19496d345ef0b20346964f6fb89
-    pristine_git_object: 1e2f6fd5a4ab1e619a4c2adb59164ae1f9aef841
+    last_write_checksum: sha1:49b271b2012c1e39a5c68283b1a05d8bdd16a36d
+    pristine_git_object: 50e5a823b0fcecd472256744372ded2fce64d085
   src/ApideckUnifySdk/Models/Components/UnifiedId.cs:
     id: 2c74881a6cd9
     last_write_checksum: sha1:7f550cbde578ec747b39524c271425dcab083780
@@ -13442,8 +13446,8 @@ trackedFiles:
     pristine_git_object: 9bf3f67d75fc22a7c08eea0c6bd46d785bbb1360
   src/ApideckUnifySdk/Models/Components/WebhookEventType.cs:
     id: a828dc57a2a8
-    last_write_checksum: sha1:2b9477f9a2d38e9cb4776641eee6599b8ab2cf6d
-    pristine_git_object: ba0f5f4b77cb07ac8563c6fc68db90696aeec8b0
+    last_write_checksum: sha1:8559c9c5ea493addb292e15a1c0dbfe868a43298
+    pristine_git_object: 80514f22d032420ecd2590fa28d599f3f83ca93e
   src/ApideckUnifySdk/Models/Components/WebhookSubscription.cs:
     id: b82126db84a7
     last_write_checksum: sha1:4e9f6e8f2d33785ffdea1522966231577607cb15
@@ -16746,8 +16750,8 @@ trackedFiles:
     pristine_git_object: bb47f035ba924dde31f11c2faf8734258db2bdfb
   src/ApideckUnifySdk/SDKConfig.cs:
     id: d0c59f3600e4
-    last_write_checksum: sha1:611712d844dcb58a83d4ff9b7d7306662cdd99a2
-    pristine_git_object: 463b38dab967ca931eedd223680e21ae1066818b
+    last_write_checksum: sha1:7360a9f85ba6a5017a09be8805e3512204406272
+    pristine_git_object: 1252233031a86f01f946bd2c9084d83f2585b5a8
   src/ApideckUnifySdk/SalesOrders.cs:
     id: c2fc472e0bd6
     last_write_checksum: sha1:1695b3fde3c609c07e235b65b9a8b5b9f6cc0149
@@ -16814,8 +16818,8 @@ trackedFiles:
     pristine_git_object: 48bf1619cd6645885f6b21de93f53a6192babc9d
   src/ApideckUnifySdk/Utils/Constants.cs:
     id: c02a6c05b62d
-    last_write_checksum: sha1:e0811dbc668accd94571039648a0d2245c4a9c63
-    pristine_git_object: 0ad1bb3a53c2ca5e654dd55f40affbf6bd398279
+    last_write_checksum: sha1:000735d88c18ca9e51c0d1f6a3bd4c32c298a7f7
+    pristine_git_object: f5f24b68d190dcfea123612d640a9dbc81e81032
   src/ApideckUnifySdk/Utils/DecimalStrConverter.cs:
     id: 9fefc3eba201
     last_write_checksum: sha1:3b6ec91d9f3ee80496be6181b9b377412a86a3ea
@@ -35311,7 +35315,7 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Csharp SDK Changes:\n* `Apideck.Accounting.JournalEntries.List()`: \n  *  `request.Filter` **Changed**\n"
+releaseNotes: "## Csharp SDK Changes:\n* `Apideck.Connector.Connectors.List()`:  `response.data[].Settings[].Type` **Changed** (Breaking ⚠️)\n* `Apideck.Connector.Connectors.Get()`:  `response.data.Settings[].Type` **Changed** (Breaking ⚠️)\n* `Apideck.Crm.Lists.List()`:  `response.data[].Name` **Changed**\n* `Apideck.Webhook.Webhooks.Create()`: \n  *  `request.createWebhookRequest.Events[]` **Changed**\n  *  `response.data.Events[]` **Changed**\n* `Apideck.Accounting.GeneralLedgerTransactions.List()`:  `response.data[]` **Changed**\n* `Apideck.Accounting.GeneralLedgerTransactions.Get()`:  `response.data` **Changed**\n* `Apideck.Accounting.TrialBalance.Get()`:  `response.data` **Changed**\n* `Apideck.Accounting.LedgerAccounts.List()`: \n  *  `request.Filter` **Changed**\n* `Apideck.Crm.Lists.Get()`:  `response.data.Name` **Changed**\n* `Apideck.Ecommerce.Orders.List()`:  `response.data[]` **Changed**\n* `Apideck.Ecommerce.Orders.Get()`:  `response.data` **Changed**\n* `Apideck.FileStorage.Files.List()`:  `response.data[].Name` **Changed**\n* `Apideck.FileStorage.Files.Search()`:  `response.data[].Name` **Changed**\n* `Apideck.FileStorage.Files.Get()`:  `response.data.Name` **Changed**\n* `Apideck.Accounting.ProfitAndLoss.Get()`:  `response.data` **Changed**\n* `Apideck.FileStorage.Folders.Get()`:  `response.data` **Changed**\n* `Apideck.Hris.EmployeeSchedules.List()`:  `response.data.Schedules[]` **Changed**\n* `Apideck.Hris.Payrolls.Get()`:  `response.data` **Changed**\n* `Apideck.Hris.EmployeePayrolls.List()`:  `response.data[]` **Changed**\n* `Apideck.Hris.EmployeePayrolls.Get()`:  `response.data` **Changed**\n* `Apideck.Hris.Payrolls.List()`:  `response.data[]` **Changed**\n* `Apideck.Accounting.BalanceSheet.Get()`:  `response.data.Reports` **Changed**\n* `Apideck.Accounting.Companies.List()`:  `response.data[]` **Changed**\n* `Apideck.Webhook.Webhooks.List()`:  `response.data[].Events[]` **Changed**\n* `Apideck.FileStorage.UploadSessions.Finish()`:  `response.data.Name` **Changed**\n* `Apideck.Webhook.Webhooks.Get()`:  `response.data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Update()`: \n  *  `request.updateWebhookRequest.Events[]` **Changed**\n  *  `response.data.Events[]` **Changed**\n* `Apideck.Webhook.Webhooks.Delete()`:  `response.data.Events[]` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - ApideckUnifySdk.sln

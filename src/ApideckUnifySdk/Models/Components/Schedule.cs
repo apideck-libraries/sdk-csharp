@@ -25,15 +25,15 @@ namespace ApideckUnifySdk.Models.Components
         /// The start date, inclusive, of the schedule period.
         /// </summary>
         [JsonProperty("start_date")]
-        public string StartDate { get; set; } = default!;
+        public string? StartDate { get; set; }
 
         /// <summary>
         /// The end date, inclusive, of the schedule period.
         /// </summary>
         [JsonProperty("end_date")]
-        public string EndDate { get; set; } = default!;
+        public string? EndDate { get; set; }
 
         [JsonProperty("work_pattern")]
-        public WorkPattern WorkPattern { get; set; } = default!;
+        public WorkPattern? WorkPattern { get; set; }
     }
 }

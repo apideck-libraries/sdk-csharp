@@ -40,8 +40,8 @@ namespace ApideckUnifySdk.Models.Components
         /// <summary>
         /// Side of the entry. Redundant with the sign of net_amount but exposed as an explicit flag for filtering convenience.
         /// </summary>
-        [JsonProperty("type", NullValueHandling = NullValueHandling.Include)]
-        public GeneralLedgerTransactionLineItemType? Type { get; set; }
+        [JsonProperty("type")]
+        public GeneralLedgerTransactionLineItemType? Type { get; set; } = null;
 
         /// <summary>
         /// Tax embedded in the line. In GL views this is typically 0 or null because tax has its own dedicated line against a tax payable/receivable account. Exposed for completeness and for tax-inclusive setups.
@@ -58,8 +58,8 @@ namespace ApideckUnifySdk.Models.Components
         [JsonProperty("tracking_categories")]
         public List<LinkedTrackingCategory?>? TrackingCategories { get; set; } = null;
 
-        [JsonProperty("ledger_account", NullValueHandling = NullValueHandling.Include)]
-        public LinkedLedgerAccount? LedgerAccount { get; set; }
+        [JsonProperty("ledger_account")]
+        public LinkedLedgerAccount? LedgerAccount { get; set; } = null;
 
         /// <summary>
         /// Line number of the resource.

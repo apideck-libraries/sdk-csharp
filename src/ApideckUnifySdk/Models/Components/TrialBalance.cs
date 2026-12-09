@@ -38,7 +38,7 @@ namespace ApideckUnifySdk.Models.Components
         /// The date the balances are reported as of. Connectors that only report per period round the requested date up to the end of its period; this field returns the date actually used.
         /// </summary>
         [JsonProperty("end_date")]
-        public string EndDate { get; set; } = default!;
+        public string? EndDate { get; set; }
 
         /// <summary>
         /// Indicates the associated currency for an amount of money. Values correspond to <a href="https://en.wikipedia.org/wiki/ISO_4217">ISO 4217</a>.
@@ -50,7 +50,7 @@ namespace ApideckUnifySdk.Models.Components
         /// One line per ledger account with a non-zero balance, plus any line the connector adds to make the report complete (see `line_type`).
         /// </summary>
         [JsonProperty("accounts")]
-        public List<Accounts> Accounts { get; set; } = default!;
+        public List<Accounts>? Accounts { get; set; }
 
         /// <summary>
         /// The sum of the debit column.

@@ -28,8 +28,8 @@ namespace ApideckUnifySdk.Models.Components
         /// <summary>
         /// The originating transaction type that produced this posting in the general ledger. Discriminates whether the entry came from an invoice, a bill, a payment, a manual journal, etc. This is the key field that distinguishes general-ledger-transactions from journal-entries (which only covers manually-captured entries). May be `null` when the upstream connector did not return an origin discriminator (e.g. Xero's single-record endpoint strips `SourceType` for every record; certain historical records also omit it). To recover a populated value, query the list endpoint.
         /// </summary>
-        [JsonProperty("source_type", NullValueHandling = NullValueHandling.Include)]
-        public GeneralLedgerTransactionSourceType? SourceType { get; set; }
+        [JsonProperty("source_type")]
+        public GeneralLedgerTransactionSourceType? SourceType { get; set; } = null;
 
         /// <summary>
         /// Identifier of the originating document in the vendor system. For example, when source_type is 'invoice', this is the id of the invoice that produced this posting. Use this id together with source_type to fetch the source document via its dedicated unified resource.
@@ -77,7 +77,7 @@ namespace ApideckUnifySdk.Models.Components
         /// Lines of the transaction. Each line affects one ledger account with either a debit or a credit. The signed sum of net_amount across all lines must equal zero (double-entry invariant).
         /// </summary>
         [JsonProperty("line_items")]
-        public List<GeneralLedgerTransactionLineItem> LineItems { get; set; } = default!;
+        public List<GeneralLedgerTransactionLineItem>? LineItems { get; set; }
 
         [JsonProperty("custom_fields")]
         public List<CustomField>? CustomFields { get; set; }
