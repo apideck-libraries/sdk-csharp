@@ -65,6 +65,18 @@ namespace ApideckUnifySdk.Models.Components
         public List<WebhookEventType> Events { get; set; } = default!;
 
         /// <summary>
+        /// Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+        /// </summary>
+        [JsonProperty("consumer_scope")]
+        public ConsumerScope ConsumerScope { get; set; } = default!;
+
+        /// <summary>
+        /// Number of consumers linked to the webhook. Always 0 when `consumer_scope` is `all`.
+        /// </summary>
+        [JsonProperty("consumer_count")]
+        public long ConsumerCount { get; set; } = default!;
+
+        /// <summary>
         /// The date and time when the object was last updated.
         /// </summary>
         [JsonProperty("updated_at")]

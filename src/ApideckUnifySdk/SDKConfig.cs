@@ -27,6 +27,8 @@ namespace ApideckUnifySdk
         /// </summary>
         public static readonly string[] ServerList = {
             "https://unify.apideck.com",
+            "https://unify-eu.apideck.com",
+            "https://unify-us.apideck.com",
         };
 
         public ISpeakeasyHttpClient Client;
@@ -49,7 +51,7 @@ namespace ApideckUnifySdk
             ServerIndex = 0;
             ConsumerId = null;
             AppId = null;
-            UserAgent = "speakeasy-sdk/csharp 0.62.0 2.969.7 10.104.1 ApideckUnifySdk";
+            UserAgent = "speakeasy-sdk/csharp 0.63.0 2.970.2 10.107.1 ApideckUnifySdk";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;

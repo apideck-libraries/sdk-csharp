@@ -101,6 +101,8 @@ namespace ApideckUnifySdk
         public IPaymentMethods PaymentMethods { get; }
 
         public IExpenseReports ExpenseReports { get; }
+
+        public ITimeEntries TimeEntries { get; }
     }
 
     public class Accounting: IAccounting
@@ -369,6 +371,12 @@ namespace ApideckUnifySdk
         /// </summary>
         public IExpenseReports ExpenseReports { get; private set; }
 
+        /// <summary>
+        /// TimeEntries SubSDK.
+        /// <see cref="ITimeEntries"/>
+        /// </summary>
+        public ITimeEntries TimeEntries { get; private set; }
+
         public Accounting(SDKConfig config)
         {
             SDKConfiguration = config;
@@ -415,6 +423,7 @@ namespace ApideckUnifySdk
             ExpenseCategories = new ExpenseCategories(SDKConfiguration);
             PaymentMethods = new PaymentMethods(SDKConfiguration);
             ExpenseReports = new ExpenseReports(SDKConfiguration);
+            TimeEntries = new TimeEntries(SDKConfiguration);
         }
     }
 }
