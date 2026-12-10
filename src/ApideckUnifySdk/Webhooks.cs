@@ -132,6 +132,7 @@ namespace ApideckUnifySdk
         /// <exception cref="UnauthorizedResponse">Unauthorized. Thrown when the API returns a 401 response.</exception>
         /// <exception cref="PaymentRequiredResponse">Payment Required. Thrown when the API returns a 402 response.</exception>
         /// <exception cref="NotFoundResponse">The specified resource was not found. Thrown when the API returns a 404 response.</exception>
+        /// <exception cref="ConflictResponse">Conflict: another request is changing the consumer scope of this webhook. Retry the request. Thrown when the API returns a 409 response.</exception>
         /// <exception cref="UnprocessableResponse">Unprocessable. Thrown when the API returns a 422 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public  Task<WebhookWebhooksUpdateResponse> UpdateAsync(
@@ -1220,6 +1221,7 @@ namespace ApideckUnifySdk
         /// <exception cref="UnauthorizedResponse">Unauthorized. Thrown when the API returns a 401 response.</exception>
         /// <exception cref="PaymentRequiredResponse">Payment Required. Thrown when the API returns a 402 response.</exception>
         /// <exception cref="NotFoundResponse">The specified resource was not found. Thrown when the API returns a 404 response.</exception>
+        /// <exception cref="ConflictResponse">Conflict: another request is changing the consumer scope of this webhook. Retry the request. Thrown when the API returns a 409 response.</exception>
         /// <exception cref="UnprocessableResponse">Unprocessable. Thrown when the API returns a 422 response.</exception>
         /// <exception cref="APIException">Default API Exception. Thrown when the API returns a 4XX or 5XX response.</exception>
         public async  Task<WebhookWebhooksUpdateResponse> UpdateAsync(
@@ -1465,6 +1467,31 @@ namespace ApideckUnifySdk
                     }
 
                     throw new NotFoundResponse(payload, httpRequest, httpResponse, httpResponseBody, deserializationException);
+                }
+
+                throw new Models.Errors.APIException("Unknown content type received", httpRequest, httpResponse, await httpResponse.Content.ReadAsStringAsync());
+            }
+            else if(responseStatusCode == 409)
+            {
+                if(Utilities.IsContentTypeMatch("application/json", contentType))
+                {
+                    var httpResponseBody = await httpResponse.Content.ReadAsStringAsync();
+                    ConflictResponsePayload payload;
+                    ResponseValidationException? deserializationException = null;
+                    try
+                    {
+                        payload = ResponseBodyDeserializer.DeserializeNotNull<ConflictResponsePayload>(httpResponseBody, NullValueHandling.Ignore);
+                    }
+                    catch (Exception ex)
+                    {
+                        deserializationException = new ResponseValidationException("Failed to deserialize response body into ConflictResponsePayload.", httpRequest, httpResponse, httpResponseBody, ex);
+                        if (!ResponseBodyDeserializer.TryConstructUnvalidated<ConflictResponsePayload>(httpResponseBody, out payload))
+                        {
+                            throw new Models.Errors.APIException("Failed to deserialize response body into ConflictResponsePayload.", httpRequest, httpResponse, httpResponseBody, ex);
+                        }
+                    }
+
+                    throw new ConflictResponse(payload, httpRequest, httpResponse, httpResponseBody, deserializationException);
                 }
 
                 throw new Models.Errors.APIException("Unknown content type received", httpRequest, httpResponse, await httpResponse.Content.ReadAsStringAsync());

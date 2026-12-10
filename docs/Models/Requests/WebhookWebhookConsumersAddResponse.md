@@ -1,0 +1,11 @@
+# WebhookWebhookConsumersAddResponse
+
+
+## Fields
+
+| Field                                                                                 | Type                                                                                  | Required                                                                              | Description                                                                           |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `HttpMeta`                                                                            | [HTTPMetadata](../../Models/Components/HTTPMetadata.md)                               | :heavy_check_mark:                                                                    | N/A                                                                                   |
+| `AddWebhookConsumersResponse`                                                         | [AddWebhookConsumersResponse](../../Models/Components/AddWebhookConsumersResponse.md) | :heavy_minus_sign:                                                                    | Consumers linked                                                                      |
+| `UnexpectedErrorResponse`                                                             | [UnexpectedErrorResponse](../../Models/Components/UnexpectedErrorResponse.md)         | :heavy_minus_sign:                                                                    | Unexpected error                                                                      |
+| `Headers`                                                                             | Dictionary<String, List<*string*>>                                                    | :heavy_check_mark:                                                                    | N/A                                                                                   |

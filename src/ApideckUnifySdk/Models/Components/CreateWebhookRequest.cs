@@ -48,5 +48,17 @@ namespace ApideckUnifySdk.Models.Components
         /// </summary>
         [JsonProperty("events")]
         public List<WebhookEventType> Events { get; set; } = default!;
+
+        /// <summary>
+        /// Consumers to link to the webhook. With `consumer_scope: included` (the default when this list is given on create, and the scope that linking sets on a webhook for all consumers), the webhook receives only the events of the linked consumers. With `consumer_scope: excluded`, it receives the events of every consumer except the linked ones. On create, not allowed with `consumer_scope: all`. Consumer ids match exactly. Adding the same consumer again has no effect. Available on Enterprise plans.
+        /// </summary>
+        [JsonProperty("consumer_ids")]
+        public List<string>? ConsumerIds { get; set; }
+
+        /// <summary>
+        /// Which consumers the webhook receives events for. `all`: every consumer. `included`: only the consumers linked to the webhook (see `/webhook/webhooks/{id}/consumers`); with no linked consumers, the webhook receives no events. `excluded`: every consumer except the linked ones; with no linked consumers, the webhook receives the events of every consumer. `included` and `excluded` are available on Enterprise plans.
+        /// </summary>
+        [JsonProperty("consumer_scope")]
+        public ConsumerScope? ConsumerScope { get; set; }
     }
 }

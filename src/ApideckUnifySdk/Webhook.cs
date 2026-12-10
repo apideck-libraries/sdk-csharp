@@ -17,6 +17,8 @@ namespace ApideckUnifySdk
     public interface IWebhook
     {
         public IWebhooks Webhooks { get; }
+
+        public IWebhookConsumers WebhookConsumers { get; }
     }
 
     public class Webhook: IWebhook
@@ -33,10 +35,17 @@ namespace ApideckUnifySdk
         /// </summary>
         public IWebhooks Webhooks { get; private set; }
 
+        /// <summary>
+        /// WebhookConsumers SubSDK.
+        /// <see cref="IWebhookConsumers"/>
+        /// </summary>
+        public IWebhookConsumers WebhookConsumers { get; private set; }
+
         public Webhook(SDKConfig config)
         {
             SDKConfiguration = config;
             Webhooks = new Webhooks(SDKConfiguration);
+            WebhookConsumers = new WebhookConsumers(SDKConfiguration);
         }
     }
 }
