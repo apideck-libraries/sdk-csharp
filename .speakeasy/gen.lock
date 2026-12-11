@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: f306da52-7172-441d-9f8c-9d055cef9c2a
 management:
-  docChecksum: 722dc3c1044ae2b8a8b7ba592af18a99
-  docVersion: 10.107.1
+  docChecksum: de7a3e1eaef620f055c9793cdfd569a2
+  docVersion: 10.108.2
   speakeasyVersion: 1.814.2
   generationVersion: 2.970.2
-  releaseVersion: 0.63.0
-  configChecksum: ec6cfa478b70ce386731d963695229df
+  releaseVersion: 0.64.0
+  configChecksum: 7120d7094a12877525785f064fb16736
   repoURL: https://github.com/apideck-libraries/sdk-csharp.git
   installationURL: https://github.com/apideck-libraries/sdk-csharp
   published: true
 persistentEdits:
-  generation_id: 9c691970-297c-417b-a863-dc7077678a51
-  pristine_commit_hash: af43532f89f07e6cf41bd04c6d97f9d951c43444
-  pristine_tree_hash: 906188067342931105c0206908ad01c456ac49d4
+  generation_id: 99a9fa73-592e-4282-8565-f02f9c0a8411
+  pristine_commit_hash: 5deedb2ec881f2ca03382b932a713fafafb74867
+  pristine_tree_hash: d15ba50e871cd812a51f269ae93edaabe63ff6c4
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -8614,8 +8614,8 @@ trackedFiles:
     pristine_git_object: 274f03eeb71f04f57a751332299db52aaacdf964
   src/ApideckUnifySdk/ApideckUnifySdk.csproj:
     id: 50925e4d8370
-    last_write_checksum: sha1:b1c66bde5270a4fd01611b583027bdff2ee49e51
-    pristine_git_object: fd19270df4fc033b6c16c807cdc609dc7f20461e
+    last_write_checksum: sha1:98625987f48924bf1f94397c4a11eb4a00a1a6f0
+    pristine_git_object: 2a20ed49a4baf6659f6ebdff4d9e6a80ae660a69
   src/ApideckUnifySdk/Apis.cs:
     id: f8e0641f5fd2
     last_write_checksum: sha1:9c8f64e11a8fafb2105515bd3928563add2eebad
@@ -17062,8 +17062,8 @@ trackedFiles:
     pristine_git_object: bb47f035ba924dde31f11c2faf8734258db2bdfb
   src/ApideckUnifySdk/SDKConfig.cs:
     id: d0c59f3600e4
-    last_write_checksum: sha1:562779d864afe42640037aa1156825cb08bb33d2
-    pristine_git_object: cc696eac1fff144aedcf242871c95399309927f6
+    last_write_checksum: sha1:922567812f8fd5fc9b25483ea748f18dd158dc5f
+    pristine_git_object: ad915867987545d07d2e8c0bf23f49d60adf548f
   src/ApideckUnifySdk/SalesOrders.cs:
     id: c2fc472e0bd6
     last_write_checksum: sha1:1695b3fde3c609c07e235b65b9a8b5b9f6cc0149
@@ -17134,8 +17134,8 @@ trackedFiles:
     pristine_git_object: 48bf1619cd6645885f6b21de93f53a6192babc9d
   src/ApideckUnifySdk/Utils/Constants.cs:
     id: c02a6c05b62d
-    last_write_checksum: sha1:02cbffbd7ad8dc1961933c1180670332d0de33d0
-    pristine_git_object: bbc21e81432cb6018a63e5216af8e190085c6514
+    last_write_checksum: sha1:8754f26048e837841947ce4f43afa2e6d46b8f8b
+    pristine_git_object: 7b418349e98bc0bbf1c177df7fdb7bbf8a4bc498
   src/ApideckUnifySdk/Utils/DecimalStrConverter.cs:
     id: 9fefc3eba201
     last_write_checksum: sha1:3b6ec91d9f3ee80496be6181b9b377412a86a3ea
@@ -35880,7 +35880,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Csharp SDK Changes:\n* `Apideck.Accounting.TimeEntries.List()`: **Added**\n* `Apideck.Accounting.TimeEntries.Create()`: **Added**\n* `Apideck.Accounting.TimeEntries.Get()`: **Added**\n* `Apideck.Accounting.TimeEntries.Update()`: **Added**\n* `Apideck.Accounting.TimeEntries.Delete()`: **Added**\n* `Apideck.Webhook.WebhookConsumers.List()`: **Added**\n* `Apideck.Webhook.WebhookConsumers.Create()`: **Added**\n* `Apideck.Webhook.WebhookConsumers.Get()`: **Added**\n* `Apideck.Webhook.WebhookConsumers.Delete()`: **Added**\n* `Apideck.Webhook.Webhooks.List()`:  `response.data[]` **Changed**\n* `Apideck.Webhook.Webhooks.Create()`: \n  *  `request.createWebhookRequest` **Changed**\n  *  `response.data` **Changed**\n* `Apideck.Webhook.Webhooks.Get()`:  `response.data` **Changed**\n* `Apideck.Webhook.Webhooks.Update()`: \n  *  `request.updateWebhookRequest.ConsumerScope` **Added**\n  *  `response.data` **Changed**\n  *  `error.status[409]` **Added**\n* `Apideck.Webhook.Webhooks.Delete()`:  `response.data` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - ApideckUnifySdk.sln
