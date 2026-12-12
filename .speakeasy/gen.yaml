@@ -16,6 +16,7 @@ generation:
     sharedNestedComponentsJan2026: false
     nameOverrideFeb2026: false
     openSingleValueEnumsOct2026: false
+    binaryContentMediaTypeDec2026: false
   auth:
     oAuth2ClientCredentialsEnabled: true
     oAuth2PasswordEnabled: true
@@ -30,7 +31,7 @@ generation:
     generateNewTests: false
     skipResponseBodyAssertions: false
 csharp:
-  version: 0.64.0
+  version: 0.65.0
   additionalDependencies: []
   author: Speakeasy
   baseErrorName: BaseException
@@ -43,6 +44,9 @@ csharp:
   enableFormatting: false
   enableSourceLink: false
   fixFlags:
+    errorOnStreamEndBeforeSentinel: false
+    parseDecimalStringsInvariant: false
+    skipAfterSuccessHookOnError: false
     spreadAdditionalProperties: false
   flattenGlobalSecurity: true
   flatteningOrder: parameters-first
