@@ -26,7 +26,7 @@ namespace ApideckUnifySdk.Models.Requests
         public string? AppId { get; set; }
 
         /// <summary>
-        /// Provide the service id you want to call (e.g., pipedrive). Only needed when a consumer has activated multiple integrations for a Unified API.
+        /// Provide the service id you want to call (e.g., pipedrive). Required when the consumer has more than one usable connection for this Unified API; without it the request is rejected with a 400 listing the service ids of those connections.
         /// </summary>
         [SpeakeasyMetadata("header:style=simple,explode=false,name=x-apideck-service-id")]
         public string? ServiceId { get; set; }
