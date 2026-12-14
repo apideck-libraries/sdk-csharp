@@ -10,6 +10,7 @@
 namespace ApideckUnifySdk.Models.Components
 {
     using ApideckUnifySdk.Utils;
+    using System;
 
     public class OpportunitiesFilter
     {
@@ -60,5 +61,8 @@ namespace ApideckUnifySdk.Models.Components
         /// </summary>
         [SpeakeasyMetadata("queryParam:name=primary_contact_id")]
         public string? PrimaryContactId { get; set; }
+
+        [SpeakeasyMetadata("queryParam:name=updated_since")]
+        public DateTime? UpdatedSince { get; set; }
     }
 }

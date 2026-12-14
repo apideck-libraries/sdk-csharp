@@ -10,6 +10,7 @@
 namespace ApideckUnifySdk.Models.Components
 {
     using ApideckUnifySdk.Utils;
+    using System;
 
     public class LeadsFilter
     {
@@ -42,5 +43,8 @@ namespace ApideckUnifySdk.Models.Components
         /// </summary>
         [SpeakeasyMetadata("queryParam:name=phone_number")]
         public string? PhoneNumber { get; set; }
+
+        [SpeakeasyMetadata("queryParam:name=updated_since")]
+        public DateTime? UpdatedSince { get; set; }
     }
 }
