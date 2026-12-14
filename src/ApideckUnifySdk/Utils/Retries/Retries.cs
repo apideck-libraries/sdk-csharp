@@ -22,6 +22,9 @@ namespace ApideckUnifySdk.Utils.Retries
     /// </summary>
     public class Retries
     {
+        private static readonly Random jitterRandom = new Random();
+        private static readonly object jitterLock = new object();
+
         private Func<Task<HttpResponseMessage>> action;
         private RetryConfig retryConfig;
         private List<string> statusCodes;
@@ -132,6 +135,14 @@ namespace ApideckUnifySdk.Utils.Retries
             }
         }
 
+        private static double NextJitter()
+        {
+            lock (jitterLock)
+            {
+                return jitterRandom.NextDouble();
+            }
+        }
+
         private static long RetryAfterMs(HttpResponseMessage response)
         {
             if (response.Headers.TryGetValues("retry-after-ms", out var retryAfterMillisecondsValues))
@@ -201,10 +212,12 @@ namespace ApideckUnifySdk.Utils.Retries
                     {
                         var computed = backoff.InitialIntervalMs * Math.Pow(backoff.BaseFactor, numAttempts);
                         var jitterMs = backoff.JitterFactor * computed;
-                        computed = computed - jitterMs + new Random().NextDouble() * (2 * jitterMs + 1);
+                        computed = computed - jitterMs + NextJitter() * (2 * jitterMs + 1);
                         computed = Math.Min(computed, backoff.MaxIntervalMs);
                         intervalMs = (long)computed;
                     }
+
+                    ex.Response?.Dispose();
 
                     await Task.Delay((int)Math.Min(Math.Min(intervalMs, backoff.MaxIntervalMs), int.MaxValue), cancellationToken);
                     numAttempts += 1;

@@ -254,7 +254,7 @@ namespace ApideckUnifySdk
         /// </summary>
         public class SDKBuilder
         {
-            private SDKConfig _sdkConfig = new SDKConfig(client: new SpeakeasyHttpClient());
+            private SDKConfig _sdkConfig = new SDKConfig(client: null, createDefaultClient: false);
 
             public SDKBuilder() { }
 
@@ -344,6 +344,7 @@ namespace ApideckUnifySdk
               if (_sdkConfig.SecuritySource == null) {
                   throw new ArgumentException("securitySource cannot be null. One of `ApiKey` or `apiKeySource` needs to be defined.");
               }
+              _sdkConfig.Client ??= new SpeakeasyHttpClient();
               return new Apideck(_sdkConfig);
             }
 
