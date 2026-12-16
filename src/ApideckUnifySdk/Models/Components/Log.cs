@@ -32,6 +32,12 @@ namespace ApideckUnifySdk.Models.Components
         public string BaseUrl { get; set; } = default!;
 
         /// <summary>
+        /// Number of calls this request was billed: 1 for the request itself, plus 1 for each additional billed call made on its behalf, such as workflow steps, lookups and pages fetched after the first. Set on Unify and Proxy parent requests only. Null on child requests, on other requests and on requests logged before this field was added.
+        /// </summary>
+        [JsonProperty("billed_count")]
+        public long? BilledCount { get; set; } = null;
+
+        /// <summary>
         /// Indicates whether or not this is a child or parent request.
         /// </summary>
         [JsonProperty("child_request")]
