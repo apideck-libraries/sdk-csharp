@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: f306da52-7172-441d-9f8c-9d055cef9c2a
 management:
-  docChecksum: 2cef3495d93d22f67bc6d18c67a8fdb1
-  docVersion: 10.111.2
-  speakeasyVersion: 1.814.4
-  generationVersion: 2.973.3
-  releaseVersion: 0.66.1
-  configChecksum: bfded6c4705dd3652a6b8d8971b89f28
+  docChecksum: 4fa1f128a14680fcaacc61ee85be722c
+  docVersion: 10.111.8
+  speakeasyVersion: 1.814.6
+  generationVersion: 2.973.6
+  releaseVersion: 0.66.2
+  configChecksum: 1ffd420000fea8ea1be1eb43d99aea6f
   repoURL: https://github.com/apideck-libraries/sdk-csharp.git
   installationURL: https://github.com/apideck-libraries/sdk-csharp
   published: true
 persistentEdits:
-  generation_id: 1491f948-774f-48eb-9228-dadc49872608
-  pristine_commit_hash: d261afe433ef8bd33b08f79bc6179396f4352e0e
-  pristine_tree_hash: 861c1db54607714d5a5bfb7693eb0b0eb850ba58
+  generation_id: eec8d498-acf0-4cae-a98d-48d12d950dd9
+  pristine_commit_hash: 9ef9f0bb593d9d279621f58b31a98329c0af1ad3
+  pristine_tree_hash: 19b0a1d5e4386cbdc329e2c2f9fbf1fd35706c23
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -8614,8 +8614,8 @@ trackedFiles:
     pristine_git_object: 274f03eeb71f04f57a751332299db52aaacdf964
   src/ApideckUnifySdk/ApideckUnifySdk.csproj:
     id: 50925e4d8370
-    last_write_checksum: sha1:29d456fac80337b0f3eab17540900977a96543af
-    pristine_git_object: 6eed9c21489ebf6fb71f4407a3fbbb9101f68d13
+    last_write_checksum: sha1:2107e7ee8428490b240b5dad6353ad04b0ddf45b
+    pristine_git_object: 194832bcefa3805089958c607821e0a7280eb3ad
   src/ApideckUnifySdk/Apis.cs:
     id: f8e0641f5fd2
     last_write_checksum: sha1:9c8f64e11a8fafb2105515bd3928563add2eebad
@@ -17062,8 +17062,8 @@ trackedFiles:
     pristine_git_object: bb47f035ba924dde31f11c2faf8734258db2bdfb
   src/ApideckUnifySdk/SDKConfig.cs:
     id: d0c59f3600e4
-    last_write_checksum: sha1:4d3d7d69245118c9c9f8b9ba0dbf8560718096f1
-    pristine_git_object: 6da4119b4b75599f79e832e35d91b7a2ca2f5f50
+    last_write_checksum: sha1:d466b5cb3a4a62c0ca7aa8960d04a1f0240edfbb
+    pristine_git_object: d0bf0e13defa3d8c8d71cb847f3aee77bb1eeb3b
   src/ApideckUnifySdk/SalesOrders.cs:
     id: c2fc472e0bd6
     last_write_checksum: sha1:1695b3fde3c609c07e235b65b9a8b5b9f6cc0149
@@ -17134,8 +17134,8 @@ trackedFiles:
     pristine_git_object: 48bf1619cd6645885f6b21de93f53a6192babc9d
   src/ApideckUnifySdk/Utils/Constants.cs:
     id: c02a6c05b62d
-    last_write_checksum: sha1:3a248478ab4911d11247e4185285402b6550e3fb
-    pristine_git_object: d59a5ae35436161e09130245cdb2377286034b84
+    last_write_checksum: sha1:9b00389aeec99c5ece18b230da13aabeb72bb48c
+    pristine_git_object: a049341045492d2333ceda6c4ae75ff05983621b
   src/ApideckUnifySdk/Utils/DecimalStrConverter.cs:
     id: 9fefc3eba201
     last_write_checksum: sha1:3b6ec91d9f3ee80496be6181b9b377412a86a3ea
