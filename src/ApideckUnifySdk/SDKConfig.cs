@@ -55,7 +55,7 @@ namespace ApideckUnifySdk
             ServerIndex = 0;
             ConsumerId = null;
             AppId = null;
-            UserAgent = "speakeasy-sdk/csharp 0.66.3 2.973.6 10.111.9 ApideckUnifySdk";
+            UserAgent = "speakeasy-sdk/csharp 0.66.4 2.973.8 10.111.10 ApideckUnifySdk";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;
