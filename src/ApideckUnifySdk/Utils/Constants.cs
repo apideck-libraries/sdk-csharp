@@ -22,17 +22,17 @@ namespace ApideckUnifySdk.Utils
         /// <summary>
         /// The version of the SDK.
         /// </summary>
-        public const string SdkVersion = "0.66.4";
+        public const string SdkVersion = "0.67.0";
 
         /// <summary>
         /// The version of the SDK generator used to create this SDK.
         /// </summary>
-        public const string SdkGenVersion = "2.973.8";
+        public const string SdkGenVersion = "2.973.9";
 
         /// <summary>
         /// The version of the OpenAPI document used to generate this SDK.
         /// </summary>
-        public const string OpenApiDocVersion = "10.111.10";
+        public const string OpenApiDocVersion = "10.112.0";
     }
 }
 
