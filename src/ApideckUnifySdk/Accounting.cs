@@ -76,6 +76,8 @@ namespace ApideckUnifySdk
 
         public IBillPayments BillPayments { get; }
 
+        public IBillPaymentRuns BillPaymentRuns { get; }
+
         public IExpenses Expenses { get; }
 
         public IAgedCreditors AgedCreditors { get; }
@@ -294,6 +296,12 @@ namespace ApideckUnifySdk
         public IBillPayments BillPayments { get; private set; }
 
         /// <summary>
+        /// BillPaymentRuns SubSDK.
+        /// <see cref="IBillPaymentRuns"/>
+        /// </summary>
+        public IBillPaymentRuns BillPaymentRuns { get; private set; }
+
+        /// <summary>
         /// Expenses SubSDK.
         /// <see cref="IExpenses"/>
         /// </summary>
@@ -410,6 +418,7 @@ namespace ApideckUnifySdk
             TrialBalance = new TrialBalance(SDKConfiguration);
             TrackingCategories = new TrackingCategories(SDKConfiguration);
             BillPayments = new BillPayments(SDKConfiguration);
+            BillPaymentRuns = new BillPaymentRuns(SDKConfiguration);
             Expenses = new Expenses(SDKConfiguration);
             AgedCreditors = new AgedCreditors(SDKConfiguration);
             AgedDebtors = new AgedDebtors(SDKConfiguration);

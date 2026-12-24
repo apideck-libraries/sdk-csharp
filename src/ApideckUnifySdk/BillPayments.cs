@@ -149,7 +149,7 @@ namespace ApideckUnifySdk
         /// Create Bill Payments in batch.
         /// </summary>
         /// <remarks>
-        /// Create multiple bill payments in a single request. Each item is processed independently, so some may be created while others fail; the response returns `200` with one result per item, in the order the items were sent. The maximum number of items accepted per request depends on the connector.
+        /// Create multiple bill payments in a single request. Each item is processed independently, so some may be created while others fail; the response returns `200` with one result per item, in the order the items were sent. The maximum number of items accepted per request depends on the connector. Each item is recorded separately from the others, and the accounting system can record one item as more than one payment. Use a <a href="https://developers.apideck.com/apis/accounting/reference#tag/Bill-Payments">bill payment</a> for one payment to one supplier. When many bills are paid as one bank transaction and you read the reconciled state of that one transaction, use <a href="https://developers.apideck.com/apis/accounting/reference#tag/Bill-Payment-Runs">Bill Payment Runs</a>.
         /// </remarks>
         /// <param name="request">A <see cref="AccountingBillPaymentsBatchAddRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -1965,7 +1965,7 @@ namespace ApideckUnifySdk
         /// Create Bill Payments in batch.
         /// </summary>
         /// <remarks>
-        /// Create multiple bill payments in a single request. Each item is processed independently, so some may be created while others fail; the response returns `200` with one result per item, in the order the items were sent. The maximum number of items accepted per request depends on the connector.
+        /// Create multiple bill payments in a single request. Each item is processed independently, so some may be created while others fail; the response returns `200` with one result per item, in the order the items were sent. The maximum number of items accepted per request depends on the connector. Each item is recorded separately from the others, and the accounting system can record one item as more than one payment. Use a <a href="https://developers.apideck.com/apis/accounting/reference#tag/Bill-Payments">bill payment</a> for one payment to one supplier. When many bills are paid as one bank transaction and you read the reconciled state of that one transaction, use <a href="https://developers.apideck.com/apis/accounting/reference#tag/Bill-Payment-Runs">Bill Payment Runs</a>.
         /// </remarks>
         /// <param name="request">A <see cref="AccountingBillPaymentsBatchAddRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
