@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: f306da52-7172-441d-9f8c-9d055cef9c2a
 management:
-  docChecksum: 73e385f5cede0b76573cd30b4bffe0b7
-  docVersion: 10.115.0
+  docChecksum: cfa48ba87e0145902252ea63af41eda2
+  docVersion: 10.115.1
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.69.0
-  configChecksum: 714a23151ac155210a44cfeb64a3dccd
+  releaseVersion: 0.69.1
+  configChecksum: 05972f9150d05c5d029831b229836378
   repoURL: https://github.com/apideck-libraries/sdk-csharp.git
   installationURL: https://github.com/apideck-libraries/sdk-csharp
   published: true
 persistentEdits:
-  generation_id: 267494b6-27ca-4249-a1d8-fd26324499fe
-  pristine_commit_hash: 542afa586963ea3f7fb443896a9a092202f2ebbf
-  pristine_tree_hash: e9fe8ea36499776aa70cfafcb5495b78aa1e6e55
+  generation_id: 17807e33-4907-4313-9751-eb03da69bd94
+  pristine_commit_hash: c9e18cec011b9e0c9c39ea87ad0a71b35d5bd031
+  pristine_tree_hash: 99a01116112f6ec53e62fafea91ee59c59e167ad
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -8694,8 +8694,8 @@ trackedFiles:
     pristine_git_object: 274f03eeb71f04f57a751332299db52aaacdf964
   src/ApideckUnifySdk/ApideckUnifySdk.csproj:
     id: 50925e4d8370
-    last_write_checksum: sha1:d5ba8581a81be9a4d4fcff8aeffcbaecfb530c9e
-    pristine_git_object: d866eb6d4882c68e8845134bdda2ee247a620f5d
+    last_write_checksum: sha1:65bbd8ba2ca7768b235fc1f94721df1dce9e5832
+    pristine_git_object: fb11300b0e0112614dcfa0cf8602350946306d69
   src/ApideckUnifySdk/Apis.cs:
     id: f8e0641f5fd2
     last_write_checksum: sha1:9c8f64e11a8fafb2105515bd3928563add2eebad
@@ -17222,8 +17222,8 @@ trackedFiles:
     pristine_git_object: bb47f035ba924dde31f11c2faf8734258db2bdfb
   src/ApideckUnifySdk/SDKConfig.cs:
     id: d0c59f3600e4
-    last_write_checksum: sha1:da6c83a5e399fef26eac24281038dc3ca50a2348
-    pristine_git_object: df7cee071a4c3dbf2d7dae718b153dbbb28c136a
+    last_write_checksum: sha1:ac6a9c8a54799d301e6fdf0fdadf841c1d9ae8bf
+    pristine_git_object: 274f9d9f1623074b286a533cb5e6cbbea010eeda
   src/ApideckUnifySdk/SalesOrders.cs:
     id: c2fc472e0bd6
     last_write_checksum: sha1:1695b3fde3c609c07e235b65b9a8b5b9f6cc0149
@@ -17294,8 +17294,8 @@ trackedFiles:
     pristine_git_object: 48bf1619cd6645885f6b21de93f53a6192babc9d
   src/ApideckUnifySdk/Utils/Constants.cs:
     id: c02a6c05b62d
-    last_write_checksum: sha1:788388db24b4480ed7ce15d55096a49ff79a95d1
-    pristine_git_object: 0ab7232d30292f5ae7035dd935e9791c62ce3511
+    last_write_checksum: sha1:a5dde09e4d7a0104b780c16a56ab7a4e51942b33
+    pristine_git_object: 9d38c899bfe5e7f949d3b109656e255f9493dc60
   src/ApideckUnifySdk/Utils/DecimalStrConverter.cs:
     id: 9fefc3eba201
     last_write_checksum: sha1:3b6ec91d9f3ee80496be6181b9b377412a86a3ea
@@ -36158,12 +36158,6 @@ examples:
           application/json: {"status_code": 400, "error": "Bad Request", "type_name": "RequestHeadersValidationError", "message": "Invalid Params", "detail": "Missing Header: x-apideck-consumer-id", "ref": "https://developers.apideck.com/errors#unauthorizederror"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Csharp SDK Changes:
-  * `Apideck.Accounting.BillPaymentRuns.List()`: **Added**
-  * `Apideck.Accounting.BillPaymentRuns.Create()`: **Added**
-  * `Apideck.Accounting.BillPaymentRuns.Get()`: **Added**
-  * `Apideck.Accounting.BillPaymentRuns.Delete()`: **Added**
 generatedFiles:
   - .gitattributes
   - ApideckUnifySdk.sln
