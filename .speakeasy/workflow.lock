@@ -2,19 +2,19 @@ speakeasyVersion: 1.814.8
 sources:
     Apideck:
         sourceNamespace: apideck
-        sourceRevisionDigest: sha256:dae67c2223bf17d1d4e407caf457751501a0a0bd409b33fa2b1226ecc7b8eb1d
-        sourceBlobDigest: sha256:651e6810ebb7c865acd131372d8ceb42d476b02f85f05cd556ec31e0b7b5ca48
+        sourceRevisionDigest: sha256:283caf8d3b61ed31721e3c83d37eebf4178a3bd0f2c65ae7c105aa196bf52a7a
+        sourceBlobDigest: sha256:97415feb46219f3b439d9200de4afa147a6852976d032ccc0ffb0bc7eca7bb91
         tags:
             - latest
-            - 10.115.0
+            - 10.115.1
 targets:
     apideck:
         source: Apideck
         sourceNamespace: apideck
-        sourceRevisionDigest: sha256:dae67c2223bf17d1d4e407caf457751501a0a0bd409b33fa2b1226ecc7b8eb1d
-        sourceBlobDigest: sha256:651e6810ebb7c865acd131372d8ceb42d476b02f85f05cd556ec31e0b7b5ca48
+        sourceRevisionDigest: sha256:283caf8d3b61ed31721e3c83d37eebf4178a3bd0f2c65ae7c105aa196bf52a7a
+        sourceBlobDigest: sha256:97415feb46219f3b439d9200de4afa147a6852976d032ccc0ffb0bc7eca7bb91
         codeSamplesNamespace: apideck-csharp-code-samples
-        codeSamplesRevisionDigest: sha256:ad69320bdba8203c27ab2cd3f678089b3d4107b28cb46f2a16b6b4f919e74dc2
+        codeSamplesRevisionDigest: sha256:66a01d5585c91a0fced3dbd6974ee6bf620842063b88a1f9990cc8a42b9256d2
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
