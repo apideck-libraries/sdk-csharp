@@ -40,7 +40,8 @@ namespace ApideckUnifySdk
         /// Note:<br/>
         ///   - Do not include any credentials in the request body. The operation uses the credentials stored on the connection.<br/>
         ///   - If a refresh token flow was performed and successful, the new access token will then be used for subsequent API requests.<br/>
-        ///   - A connection that is waiting for confirmation is returned with its stored state, without a refresh or a validation request.
+        ///   - A connection that is waiting for confirmation is returned with its stored state, without a refresh or a validation request.<br/>
+        ///   - When the refresh flow needs a refresh token and the connection has none, the refresh is not started. The validation request then follows the conditions above. A connection that still needs OAuth authorization is returned with its stored state, and nothing is saved. Authorize the connection again to get new tokens.
         /// </remarks>
         /// <param name="request">A <see cref="VaultValidateConnectionStateRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>
@@ -89,7 +90,8 @@ namespace ApideckUnifySdk
         /// Note:<br/>
         ///   - Do not include any credentials in the request body. The operation uses the credentials stored on the connection.<br/>
         ///   - If a refresh token flow was performed and successful, the new access token will then be used for subsequent API requests.<br/>
-        ///   - A connection that is waiting for confirmation is returned with its stored state, without a refresh or a validation request.
+        ///   - A connection that is waiting for confirmation is returned with its stored state, without a refresh or a validation request.<br/>
+        ///   - When the refresh flow needs a refresh token and the connection has none, the refresh is not started. The validation request then follows the conditions above. A connection that still needs OAuth authorization is returned with its stored state, and nothing is saved. Authorize the connection again to get new tokens.
         /// </remarks>
         /// <param name="request">A <see cref="VaultValidateConnectionStateRequest"/> parameter.</param>
         /// <param name="retryConfig">The retry configuration to use for this operation.</param>

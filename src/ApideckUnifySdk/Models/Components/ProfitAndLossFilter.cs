@@ -44,6 +44,12 @@ namespace ApideckUnifySdk.Models.Components
         public string? LocationId { get; set; }
 
         /// <summary>
+        /// Filter by department id.
+        /// </summary>
+        [SpeakeasyMetadata("queryParam:name=department_id")]
+        public string? DepartmentId { get; set; }
+
+        /// <summary>
         /// The accounting method used for the report: cash or accrual.
         /// </summary>
         [SpeakeasyMetadata("queryParam:name=accounting_method")]
