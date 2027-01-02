@@ -15,6 +15,12 @@ namespace ApideckUnifySdk.Models.Components
     public class ContactsFilter
     {
         /// <summary>
+        /// Comma-separated list of contact IDs to filter by (e.g. `12345,67890`).
+        /// </summary>
+        [SpeakeasyMetadata("queryParam:name=ids")]
+        public string? Ids { get; set; }
+
+        /// <summary>
         /// Name of the contact to filter on.
         /// </summary>
         [SpeakeasyMetadata("queryParam:name=name")]

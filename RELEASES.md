@@ -1699,3 +1699,13 @@ Based on:
 - [csharp v0.69.1] .
 ### Releases
 - [NuGet v0.69.1] https://www.nuget.org/packages/ApideckUnifySdk/0.69.1 - .
+
+## 2027-01-02 00:11:15
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.8 (2.973.9) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [csharp v0.70.0] .
+### Releases
+- [NuGet v0.70.0] https://www.nuget.org/packages/ApideckUnifySdk/0.70.0 - .

@@ -15,6 +15,12 @@ namespace ApideckUnifySdk.Models.Components
     public class OpportunitiesFilter
     {
         /// <summary>
+        /// Comma-separated list of opportunity IDs to filter by (e.g. `12345,67890`).
+        /// </summary>
+        [SpeakeasyMetadata("queryParam:name=ids")]
+        public string? Ids { get; set; }
+
+        /// <summary>
         /// Title of the opportunity to filter on.
         /// </summary>
         [SpeakeasyMetadata("queryParam:name=title")]
